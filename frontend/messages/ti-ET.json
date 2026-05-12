@@ -1,0 +1,411 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "close": "Close",
+    "add": "Add",
+    "remove": "Remove",
+    "update": "Update",
+    "view": "View",
+    "print": "Print",
+    "export": "Export",
+    "import": "Import",
+    "filter": "Filter",
+    "sort": "Sort",
+    "actions": "Actions",
+    "details": "Details",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "date": "Date",
+    "time": "Time",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "select": "Select",
+    "all": "All",
+    "none": "None",
+    "language": "Language"
+  },
+  "dashboard": {
+    "title": "DATA ANALYSIS",
+    "tabs": {
+      "overview": "Overview",
+      "progress": "Progress",
+      "tracking": "Tracking",
+      "reports": "Reports"
+    },
+    "cards": {
+      "salesAnalysis": {
+        "title": "Sales Analysis",
+        "subtitle": "Monthly revenue performance",
+        "totalSales": "Total Sales",
+        "previousYear": "Previous Year"
+      },
+      "totalExpenses": {
+        "title": "Total Expenses"
+      },
+      "goalProgress": {
+        "title": "Goal Progress",
+        "remaining": "Remaining"
+      },
+      "distribution": {
+        "title": "Distribution",
+        "subtitle": "By Category",
+        "total": "Total"
+      },
+      "weeklyExpenses": {
+        "title": "Weekly Expenses",
+        "subtitle": "Consolidated outflow"
+      }
+    },
+    "charts": {
+      "sales": "Sales",
+      "expenses": "Expenses",
+      "distribution": "Distribution"
+    }
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "sales": "Sales",
+    "products": "Products",
+    "clients": "Clients",
+    "suppliers": "Suppliers",
+    "stock": "Inventory",
+    "hr": "Human Resources",
+    "finance": "Finance",
+    "reports": "Reports",
+    "settings": "Settings",
+    "help": "Help"
+  },
+  "sidebar": {
+    "groups": {
+      "main": "MAIN",
+      "purchases": "PURCHASING & EXPENSES",
+      "management": "MANAGEMENT",
+      "finance": "FINANCE",
+      "hr": "HUMAN RESOURCES",
+      "admin": "ADMINISTRATION"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "sales": "Sales & Services",
+      "serviceOrders": "Service Orders",
+      "newExpense": "New Expense",
+      "history": "History",
+      "suppliers": "Suppliers",
+      "clients": "Clients",
+      "products": "Products & Services",
+      "archive": "Archive",
+      "overview": "Overview",
+      "reports": "Reports",
+      "userArchive": "User Archive",
+      "loans": "Loans",
+      "requests": "Requests",
+      "closeRegister": "Close Register",
+      "employees": "Employees",
+      "salaries": "Salaries & Payroll",
+      "vacations": "Vacations & Absences",
+      "evaluations": "Evaluations",
+      "documents": "Documents",
+      "settings": "System Settings",
+      "users": "Users",
+      "compliance": "AGT Compliance",
+      "cashReport": "Cash Report",
+      "integrity": "Integrity & Compliance"
+    }
+  },
+  "auth": {
+    "loginTitle": "Sign In",
+    "email": "Email",
+    "password": "Password",
+    "passwordLabel": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "loginButton": "Sign In",
+    "accessSystem": "Access System",
+    "accessing": "Accessing...",
+    "invalidCredentials": "Invalid credentials",
+    "welcome": "Welcome to Kiasoft",
+    "welcomeSimple": "Welcome",
+    "enterCredentials": "Enter your credentials to continue.",
+    "professionalEmail": "Professional Email",
+    "loginSuccess": "Login successful"
+  },
+  "loginMarketing": {
+    "title": "Intelligent Management.",
+    "subtitle": "Empower your company management with total control and security.",
+    "os": "Operating System",
+    "version": "Version",
+    "configNetwork": "Network Config"
+  },
+  "pos": {
+    "title": "Point of Sale",
+    "addProduct": "Add Product",
+    "total": "Total",
+    "pay": "Pay",
+    "discount": "Discount",
+    "customer": "Customer",
+    "paymentMethod": "Payment Method",
+    "cash": "Cash",
+    "card": "Card",
+    "quantity": "Quantity",
+    "price": "Price",
+    "cart": "Cart",
+    "empty": "Empty",
+    "checkout": "Checkout",
+    "searchPlaceholder": "Search products...",
+    "emptyCart": "Empty cart",
+    "payment": "Payment",
+    "success": "Sale completed successfully!",
+    "cancel": "Cancel"
+  },
+  "serviceOrders": {
+    "title": "Service Orders",
+    "subtitle": "Manage services, installations and production",
+    "newOrder": "New Order",
+    "searchPlaceholder": "Search by client, description or status...",
+    "formTitle": "Service Registration",
+    "client": "Client",
+    "details": "Details",
+    "selectClient": "Select Client...",
+    "priority": "Priority",
+    "description": "Description",
+    "descriptionPlaceholder": "Ex: Installation of 5m x 2m Banner",
+    "deadline": "Deadline",
+    "notes": "Internal Notes",
+    "notesPlaceholder": "Measurements, materials, team...",
+    "save": "Create Order",
+    "cancel": "Cancel",
+    "status": "Status",
+    "id": "ID",
+    "priorities": {
+      "LOW": "Low",
+      "NORMAL": "Normal",
+      "HIGH": "High",
+      "URGENT": "Urgent"
+    },
+    "statuses": {
+      "PENDING": "Pending",
+      "IN_PROGRESS": "In Progress",
+      "COMPLETED": "Completed",
+      "CANCELED": "Canceled"
+    },
+    "empty": "No service orders found."
+  },
+  "archive": {
+    "title": "Invoice Archive",
+    "subtitle": "Browse sales history organized by day.",
+    "searchPlaceholder": "Search date (YYYY-MM-DD)...",
+    "headerTitle": "System History",
+    "invoices": "Invoices",
+    "total": "Total",
+    "empty": "No records found for this date."
+  },
+  "financial": {
+    "title": "Financial",
+    "subtitle": "Complete cash flow control",
+    "newIncome": "New Income",
+    "newExpense": "New Expense",
+    "totalIncome": "Total Income",
+    "totalExpense": "Total Expenses",
+    "currentBalance": "Current Balance",
+    "tabs": {
+      "transactions": "Statement (Transactions)",
+      "payables": "Accounts Payable",
+      "receivables": "Accounts Receivable"
+    },
+    "filters": "Filters & Search",
+    "searchPlaceholder": "Search...",
+    "table": {
+      "date": "Date",
+      "description": "Description",
+      "category": "Category",
+      "amount": "Amount",
+      "type": "Type",
+      "origin": "Origin",
+      "status": "Status",
+      "dueDate": "Due Date",
+      "supplier": "Supplier",
+      "total": "Total",
+      "remaining": "Remaining",
+      "action": "Action",
+      "invoice": "Invoice",
+      "client": "Client"
+    },
+    "types": {
+      "INCOME": "Income",
+      "EXPENSE": "Expense"
+    },
+    "actions": {
+      "pay": "Pay",
+      "receive": "Receive",
+      "save": "Save",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "modals": {
+      "newIncomeTitle": "New Income",
+      "newExpenseTitle": "New Expense",
+      "paymentTitle": "Make Payment",
+      "receiveTitle": "Receive Payment"
+    },
+    "requests": {
+      "title": "Expense Requests",
+      "subtitle": "Management of fund requests and corporate reimbursements",
+      "newRequest": "NEW REQUEST",
+      "cancelButton": "CANCEL",
+      "confirmButton": "Confirm Submission",
+      "searchPlaceholder": "Search by description, requester or category...",
+      "emptyTitle": "No requests registered",
+      "emptySubtitle": "All your expense requests will appear here.",
+      "emptySearchTitle": "No requests found",
+      "emptySearchSubtitle": "Try searching for another term.",
+      "form": {
+        "title": "Request Data",
+        "amount": "Estimated Amount (Kz)",
+        "date": "Date Needed",
+        "category": "Category",
+        "description": "Detailed Description",
+        "descriptionPlaceholder": "Specify the reason for the expense..."
+      },
+      "table": {
+        "date": "Date",
+        "description": "Description",
+        "requester": "Requester",
+        "category": "Category",
+        "amount": "Amount",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "status": {
+        "COMPLETED": "Approved",
+        "REJECTED": "Rejected",
+        "PENDING": "Pending",
+        "CANCELLED": "Cancelled"
+      },
+      "categories": {
+        "operational": "Operational Expense",
+        "food": "Food",
+        "transport": "Transport",
+        "office": "Office Supplies",
+        "reimbursement": "Reimbursement",
+        "other": "Other"
+      },
+      "alerts": {
+        "success": "Request sent successfully!",
+        "error": "Error sending request.",
+        "processError": "Error processing request.",
+        "cancelConfirm": "Are you sure you want to CANCEL this expense? The amount will be returned to the cash drawer."
+      }
+    }
+  },
+  "loans": {
+    "title": "Grouped Loans",
+    "subtitle": "Consolidated management by beneficiary",
+    "newLoan": "New Loan",
+    "totalLent": "Total Lent",
+    "received": "Received",
+    "pending": "Pending",
+    "searchPlaceholder": "Search Beneficiary...",
+    "table": {
+      "beneficiary": "Beneficiary",
+      "totalDebt": "Total Debt",
+      "paidAmount": "Paid Amount",
+      "remaining": "Remaining",
+      "status": "Status",
+      "actions": "Actions",
+      "date": "Date",
+      "originalAmount": "Original Amount"
+    },
+    "status": {
+      "paid": "PAID OFF",
+      "inDebt": "IN DEBT",
+      "paid_status": "PAID",
+      "pending_status": "PENDING"
+    },
+    "actions": {
+      "repay": "REPAY",
+      "back": "Back",
+      "cancel": "Cancel",
+      "confirm": "Confirm Loan",
+      "confirmPayment": "CONFIRM PAYMENT"
+    },
+    "history": "Loan History of {name}",
+    "modals": {
+      "repaymentTitle": "Repayment from {name}",
+      "remainingDebt": "Total Remaining Debt",
+      "repayAmount": "How much to repay today?",
+      "repayDate": "Repayment Date",
+      "useCashDrawer": "Enter in Cash Drawer?",
+      "cashDrawerNote": "The mount will be recorded as <highlight>Cash Entry</highlight> on the selected date."
+    },
+    "new": {
+      "title": "New Loan",
+      "details": "Loan Details",
+      "type": "Type",
+      "beneficiary": "Beneficiary",
+      "amount": "Amount",
+      "interest": "Interest (Optional)",
+      "date": "Loan Date",
+      "paymentStart": "Payment Start",
+      "notes": "Notes",
+      "deductCash": "Deduct from Current Cash?",
+      "deductCashNote": "If checked, the amount will be deducted from your cash closing as an expense.",
+      "types": {
+        "client": "Client",
+        "employee": "Employee",
+        "other": "Other (Manual)"
+      },
+      "placeholders": {
+        "name": "Beneficiary Name",
+        "select": "Select...",
+        "notes": "Optional notes..."
+      }
+    }
+  },
+  "hr": {
+    "employees": "Employees",
+    "addEmployee": "Add Employee",
+    "salary": "Salary",
+    "department": "Department",
+    "position": "Position",
+    "payroll": "Payroll",
+    "attendance": "Attendance",
+    "leave": "Leave",
+    "performance": "Performance"
+  },
+  "finance": {
+    "revenue": "Revenue",
+    "expense": "Expense",
+    "profit": "Profit",
+    "loss": "Loss",
+    "balance": "Balance",
+    "transaction": "Transaction",
+    "invoice": "Invoice",
+    "payment": "Payment",
+    "debt": "Debt"
+  },
+  "settings": {
+    "general": "General",
+    "company": "Company",
+    "users": "Users",
+    "security": "Security",
+    "notifications": "Notifications",
+    "language": "Language",
+    "currency": "Currency",
+    "timezone": "Timezone",
+    "theme": "Theme"
+  }
+}

@@ -1,0 +1,430 @@
+'use client';
+
+import { useState, useEffect, Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { Loader2, Printer, ArrowLeft } from 'lucide-react';
+import { useRouter } from 'next/navigation';
+
+function PrintContent() {
+    const searchParams = useSearchParams();
+    const router = useRouter();
+    const type = searchParams.get('type');
+    const userId = searchParams.get('userId');
+
+    const [user, setUser] = useState<any>(null);
+    const [config, setConfig] = useState<any>(null);
+    const [loading, setLoading] = useState(true);
+
+    useEffect(() => {
+        if (!userId) {
+            console.error("Print Page: No userId provided in URL");
+            setLoading(false);
+            return;
+        }
+
+        console.log("Print Page: Fetching data for userId", userId);
+
+        const fetchData = async () => {
+            try {
+                // Fetch Users
+                const usersRes = await fetch(`/api/admin/users`);
+                if (!usersRes.ok) {
+                    throw new Error(`Failed to fetch users: ${usersRes.status}`);
+                }
+                const usersData = await usersRes.json();
+                console.log("Print Page: Users data received", Array.isArray(usersData) ? usersData.length : "Not an array");
+
+                // Fetch Settings
+                const settingsRes = await fetch(`/api/settings`);
+                let configData = {};
+                if (settingsRes.ok) {
+                    configData = await settingsRes.json();
+                }
+
+                // Find User
+                if (Array.isArray(usersData)) {
+                    const found = usersData.find((u: any) => u.id === userId);
+                    if (found) {
+                        console.log("Print Page: User found", found.name);
+                        setUser(found);
+                    } else {
+                        console.error("Print Page: User ID not found in users list");
+                    }
+                } else {
+                    console.error("Print Page: Users API did not return an array");
+                }
+
+                setConfig(configData);
+            } catch (err) {
+                console.error("Print Page: Error fetching data", err);
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        fetchData();
+    }, [userId]);
+
+    const handlePrint = () => {
+        window.print();
+    };
+
+    // Explicit inline styles to prevent "white on white" text if Tailwind fails
+    if (loading) return (
+        <div style={{ display: 'flex', height: '100vh', width: '100%', alignItems: 'center', justifyContent: 'center', backgroundColor: '#09090b', color: 'white' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <Loader2 className="animate-spin" /> Carregando dados...
+            </div>
+        </div>
+    );
+
+    if (!user) return (
+        <div style={{ display: 'flex', height: '100vh', width: '100%', alignItems: 'center', justifyContent: 'center', backgroundColor: '#09090b', color: '#ef4444', flexDirection: 'column', gap: '1rem' }}>
+            <h1 style={{ fontSize: '1.5rem', fontWeight: 'bold' }}>Erro ao visualizar documento</h1>
+            <p>Não foi possível encontrar o colaborador ou os dados não carregaram.</p>
+            <p style={{ fontSize: '0.8rem', color: '#666' }}>ID: {userId}</p>
+            <button onClick={() => router.back()} style={{ padding: '0.5rem 1rem', backgroundColor: '#333', color: 'white', border: 'none', borderRadius: '5px', cursor: 'pointer' }}>
+                Voltar
+            </button>
+        </div>
+    );
+
+    // Formatting Helpers
+    const formatDate = (date: any) => {
+        try {
+            if (!date) return new Date().toLocaleDateString('pt-AO', { day: 'numeric', month: 'long', year: 'numeric' });
+            const d = new Date(date);
+            if (isNaN(d.getTime())) return new Date().toLocaleDateString('pt-AO', { day: 'numeric', month: 'long', year: 'numeric' }); // Fallback to now
+            return d.toLocaleDateString('pt-AO', { day: 'numeric', month: 'long', year: 'numeric' });
+        } catch (e) {
+            return "DATA INVÁLIDA";
+        }
+    };
+
+    // Safety helper for math
+    const getNextYearDate = (date: any) => {
+        try {
+            const d = date ? new Date(date) : new Date();
+            if (isNaN(d.getTime())) {
+                const now = new Date();
+                now.setFullYear(now.getFullYear() + 1);
+                return now;
+            }
+            d.setFullYear(d.getFullYear() + 1);
+            return d;
+        } catch (e) {
+            return new Date();
+        }
+    };
+
+    const formatMoney = (val: number) => {
+        try {
+            return new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(isNaN(val) ? 0 : val);
+        } catch (e) {
+            return "0,00 Kz";
+        }
+    };
+
+    const CompanyHeader = () => (
+        <div className="mb-12 text-center border-b-2 border-black pb-6">
+            <h1 className="text-3xl font-bold uppercase tracking-widest mb-2 font-serif">{config?.companyName || 'NOME DA EMPRESA LDA.'}</h1>
+            <p className="text-sm font-serif">{config?.address || 'Endereço da Sede Social, Luanda, Angola'}</p>
+            <p className="text-sm font-serif">NIF: {config?.nif || '0000000000'} | Tel: {config?.phone || '+244 900 000 000'}</p>
+        </div>
+    );
+
+    const SignatureSection = () => (
+        <div className="mt-28 grid grid-cols-2 gap-20 break-inside-avoid">
+            <div className="text-center">
+                <div className="border-t border-black pt-2 mb-2 font-bold uppercase text-sm">Pela Empregadora</div>
+                <div className="h-16"></div>
+                <div className="text-xs uppercase">(Assinatura e Carimbo)</div>
+            </div>
+            <div className="text-center">
+                <div className="border-t border-black pt-2 mb-2 font-bold uppercase text-sm">O Trabalhador</div>
+                <div className="h-16"></div>
+                <div className="text-xs uppercase">{user.name}</div>
+            </div>
+        </div>
+    );
+
+    const renderContent = () => {
+        switch (type) {
+            case 'contract_unlimited':
+                return (
+                    <div className="font-serif text-justify leading-relaxed text-black">
+                        <h2 className="text-2xl font-bold text-center mb-10 uppercase decoration-double underline underline-offset-4">Contrato de Trabalho por Tempo Indeterminado</h2>
+
+                        <p className="mb-6">
+                            Entre:
+                        </p>
+
+                        <p className="mb-4">
+                            <strong>PRIMEIRO:</strong> <strong>{config?.companyName || 'A EMPRESA'}</strong>, com sede em {config?.address || 'Luanda'}, contribuinte fiscal nº {config?.nif || '...'}, adiante designada abreviadamente por <strong>ENTIDADE EMPREGADORA</strong>.
+                        </p>
+
+                        <p className="mb-8">
+                            <strong>SEGUNDO:</strong> <strong>{user.name}</strong>, de nacionalidade Angolana, estado civil {user.maritalStatus || 'solteiro'}, portador do Bilhete de Identidade nº {user.identityCardNumber || '................'}, residente em {user.address || 'Luanda'}, adiante designado por <strong>TRABALHADOR</strong>.
+                        </p>
+
+                        <p className="mb-6">
+                            É celebrado o presente Contrato de Trabalho por Tempo Indeterminado, que se rege pela Lei Geral do Trabalho (Lei nº 7/15 de 15 de Junho) e pelas cláusulas seguintes:
+                        </p>
+
+                        <div className="space-y-6">
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 1ª (Funções e Categoria)</h3>
+                                <p>O Trabalhador é admitido para desempenhar as funções de <strong>{user.jobTitle || '................'}</strong>, ou outras afins funcionalmente ligadas, para as quais tenha a necessária aptidão e formação profissional.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 2ª (Local de Trabalho)</h3>
+                                <p>O local de trabalho situa-se na sede da empresa em {config?.address || 'Luanda'}, podendo, no entanto, a Entidade Empregadora determinar a sua deslocação temporária ou definitiva para outro local, por razões de serviço.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 3ª (Duração e Início)</h3>
+                                <p>O presente contrato é celebrado por tempo indeterminado, produzindo os seus efeitos a partir de <strong>{formatDate(user.createdAt)}</strong>.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 4ª (Período Experimental)</h3>
+                                <p>O período experimental tem a duração de 60 (sessenta) dias, durante o qual qualquer das partes pode rescindir o contrato sem aviso prévio ou invocação de justa causa.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 5ª (Remuneração)</h3>
+                                <p>Como contrapartida do trabalho prestado, o Trabalhador auferirá o salário base mensal de <strong>{formatMoney(user.salary || 0)}</strong>, sujeito aos descontos legais em vigor (Segurança Social e IRT).</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 6ª (Horário de Trabalho)</h3>
+                                <p>O horário de trabalho será de 40 horas semanais, distribuídas de Segunda a Sexta-feira, das 08:00 às 17:00, com intervalo para almoço.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 7ª (Férias)</h3>
+                                <p>O Trabalhador tem direito a um período de férias de 22 dias úteis por cada ano completo de trabalho, nos termos da Lei Geral do Trabalho.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 8ª (Confidencialidade)</h3>
+                                <p>O Trabalhador obriga-se a manter estrito sigilo sobre todos os assuntos e informações a que tenha acesso no exercício das suas funções.</p>
+                            </div>
+                        </div>
+
+                        <p className="mt-8 mb-4">
+                            O presente contrato é feito e assinado em duplicado, ficando um exemplar na posse de cada uma das partes.
+                        </p>
+
+                        <p className="text-right">
+                            Luanda, {formatDate(new Date())}
+                        </p>
+                    </div>
+                );
+
+            case 'contract_fixed':
+                return (
+                    <div className="font-serif text-justify leading-relaxed text-black">
+                        <h2 className="text-2xl font-bold text-center mb-10 uppercase decoration-double underline underline-offset-4">Contrato de Trabalho a Termo Certo</h2>
+
+                        <p className="mb-6">
+                            Entre:
+                        </p>
+
+                        <p className="mb-4">
+                            <strong>PRIMEIRO:</strong> <strong>{config?.companyName || 'A EMPRESA'}</strong>, com sede em {config?.address || 'Luanda'}, NIF {config?.nif || '...'}, adiante designada abreviadamente por <strong>ENTIDADE EMPREGADORA</strong>.
+                        </p>
+
+                        <p className="mb-8">
+                            <strong>SEGUNDO:</strong> <strong>{user.name}</strong>, de nacionalidade Angolana, BI nº {user.identityCardNumber || '................'}, residente em {user.address || 'Luanda'}, adiante designado por <strong>TRABALHADOR</strong>.
+                        </p>
+
+                        <p className="mb-6">
+                            Considerando que a necessidade de contratação visa satisfazer necessidades temporárias da empresa, é celebrado o presente contrato a termo certo, nos termos seguintes:
+                        </p>
+
+                        <div className="space-y-6">
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 1ª (Objeto)</h3>
+                                <p>O Trabalhador exercerá as funções de <strong>{user.jobTitle || '................'}</strong>, sob a autoridade e direção da Entidade Empregadora.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 2ª (Duração)</h3>
+                                <p>O presente contrato tem a duração determinada de <strong>12 (doze) meses</strong>, com início em {formatDate(user.createdAt)} e termo previsto para {formatDate(getNextYearDate(user.createdAt))}.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 3ª (Renovação)</h3>
+                                <p>O contrato renovar-se-á automaticamente por iguais períodos se não for denunciado por qualquer das partes com a antecedência mínima legal.</p>
+                            </div>
+
+                            <div>
+                                <h3 className="font-bold uppercase mb-2">Cláusula 4ª (Remuneração)</h3>
+                                <p>Pelo exercício das suas funções, o Trabalhador receberá a quantia mensal ilíquida de <strong>{formatMoney(user.salary || 0)}</strong>.</p>
+                            </div>
+                        </div>
+
+                        <p className="mt-8 mb-4">
+                            Li e aceito, o Trabalhador reconhece que este contrato caducará no termo do seu prazo, salvo renovação.
+                        </p>
+
+                        <p className="text-right">
+                            Luanda, {formatDate(new Date())}
+                        </p>
+                    </div>
+                );
+
+            case 'declaration_service':
+                return (
+                    <div className="font-serif text-black leading-loose text-lg mt-12">
+                        <h2 className="text-3xl font-bold text-center mb-16 uppercase underline decoration-double underline-offset-8">Declaração de Serviço</h2>
+
+                        <p className="indent-16 mb-8 text-justify">
+                            Para os devidos e legais efeitos, a pedido do interessado, a <strong>{config?.companyName || 'EMPRESA'}</strong> declara que o Senhor(a) <strong>{user.name}</strong>, portador(a) do Bilhete de Identidade nº <strong>{user.identityCardNumber || '................'}</strong>, é nosso colaborador, exercendo a função de <strong>{user.jobTitle || 'Função não definida'}</strong> com zelo e profissionalismo.
+                        </p>
+
+                        <p className="indent-16 mb-8 text-justify">
+                            Mais se declara que o referido colaborador iniciou o seu vínculo laboral em <strong>{formatDate(user.createdAt)}</strong> e aufere atualmente um vencimento mensal ilíquido de <strong>{formatMoney(user.salary || 0)}</strong>.
+                        </p>
+
+                        <p className="indent-16 mb-16 text-justify">
+                            Por ser verdade, e não haver nada mais a constar, passamos a presente declaração que vai devidamente assinada e autenticada com o carimbo a óleo em uso nesta instituição.
+                        </p>
+
+                        <p className="text-center mt-20">
+                            Luanda, aos {formatDate(new Date())}
+                        </p>
+                    </div>
+                );
+            case 'disciplinary':
+                return (
+                    <div className="font-serif text-black">
+                        <h2 className="text-2xl font-bold text-center mb-2 uppercase text-red-700">Nota Disciplinar</h2>
+                        <div className="h-1 bg-red-700 w-32 mx-auto mb-10"></div>
+
+                        <div className="border border-gray-400 p-6 mb-8 bg-gray-50">
+                            <table className="w-full">
+                                <tbody>
+                                    <tr>
+                                        <td className="font-bold py-2 w-1/3">Nome do Colaborador:</td>
+                                        <td className="py-2 border-b border-gray-300">{user.name}</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="font-bold py-2">Cargo / Função:</td>
+                                        <td className="py-2 border-b border-gray-300">{user.jobTitle}</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="font-bold py-2">Data da Ocorrência:</td>
+                                        <td className="py-2 border-b border-gray-300">___/___/______</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h3 className="font-bold uppercase mb-4 text-sm bg-gray-200 p-2 border-l-4 border-black">1. Descrição dos Factos</h3>
+                        <div className="w-full h-48 border border-gray-400 rounded p-4 mb-8 leading-8" contentEditable suppressContentEditableWarning>
+                            (Descreva aqui detalhadamente a infração cometida...)
+                        </div>
+
+                        <h3 className="font-bold uppercase mb-4 text-sm bg-gray-200 p-2 border-l-4 border-black">2. Enquadramento da Falta</h3>
+                        <div className="grid grid-cols-2 gap-4 mb-8 ml-4">
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Assiduidade / Pontualidade</label>
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Desobediência</label>
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Negligência Profissional</label>
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Comportamento Impróprio</label>
+                        </div>
+
+                        <h3 className="font-bold uppercase mb-4 text-sm bg-gray-200 p-2 border-l-4 border-black">3. Medida Disciplinar Aplicada</h3>
+                        <div className="grid grid-cols-2 gap-4 mb-12 ml-4">
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Advertência Verbal</label>
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Repreensão Registada</label>
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Multa / Desconto</label>
+                            <label className="flex items-center gap-3"><input type="checkbox" className="w-5 h-5" /> Suspensão</label>
+                        </div>
+
+                        <div className="mt-16 pt-8 border-t border-gray-400">
+                            <p className="text-sm font-bold mb-8">Declaração do Colaborador:</p>
+                            <p className="text-sm">Tomei conhecimento desta nota disciplinar em ___/___/______.</p>
+                            <div className="mt-8 border-t border-black w-1/2 pt-2 text-xs uppercase text-center ml-auto mr-auto">Assinatura do Colaborador</div>
+                        </div>
+                    </div>
+                );
+
+            default:
+                return <div>Documento não reconhecido.</div>;
+        }
+    };
+
+    return (
+        <div style={{ minHeight: '100vh', backgroundColor: '#18181b', color: '#000' }} className="print:bg-white font-serif">
+            {/* Screen-only Controls */}
+            <div className="fixed top-0 left-0 right-0 h-16 bg-zinc-950/90 backdrop-blur border-b border-white/10 flex items-center justify-between px-8 print:hidden shadow-2xl z-50">
+                <button
+                    onClick={() => router.back()}
+                    className="flex items-center gap-2 text-zinc-400 hover:text-white transition-colors"
+                >
+                    <ArrowLeft size={20} />
+                    <span className="font-sans font-medium">Voltar</span>
+                </button>
+
+                <div className="text-white font-sans text-lg font-medium opacity-90">Visualização de Impressão</div>
+
+                <button
+                    onClick={handlePrint}
+                    className="bg-blue-600 hover:bg-blue-500 text-white px-8 py-3 rounded-xl font-sans font-bold flex items-center gap-3 transition-all shadow-[0_0_20px_rgba(37,99,235,0.3)] hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] active:scale-95"
+                >
+                    <Printer size={20} />
+                    IMPRIMIR DOCUMENTO
+                </button>
+            </div>
+
+            {/* A4 Page Container */}
+            <div className="flex justify-center py-24 print:p-0 print:m-0">
+                <div className="
+                    bg-white 
+                    w-[210mm] min-h-[297mm] 
+                    p-[25mm] 
+                    shadow-2xl print:shadow-none 
+                    print:w-full print:h-full
+                    print:m-0
+                    relative flex flex-col justify-between
+                ">
+                    <div>
+                        <CompanyHeader />
+                        {renderContent()}
+                    </div>
+                    {type !== 'disciplinary' && <SignatureSection />}
+
+                    {/* Legal Footer */}
+                    <div className="text-center text-[9px] text-gray-400 uppercase tracking-widest mt-12 pt-4 border-t border-gray-100 font-sans break-inside-avoid">
+                        Processado por Kiasoft | Gestão Integrada
+                    </div>
+                </div>
+            </div>
+
+            <style jsx global>{`
+                @media print {
+                    @page { 
+                        size: A4; 
+                        margin: 0; 
+                    }
+                    body { 
+                        background: white !important; 
+                        color: black !important;
+                    }
+                    /* Hide everything that is not the printable area if needed, though the container logic usually handles it */
+                }
+            `}</style>
+        </div>
+    );
+}
+
+export default function PrintDocumentPage() {
+    return (
+        <Suspense fallback={<div style={{ display: 'flex', height: '100vh', alignItems: 'center', justifyContent: 'center', backgroundColor: '#09090b', color: 'white' }}><Loader2 className="animate-spin" /></div>}>
+            <PrintContent />
+        </Suspense>
+    );
+}

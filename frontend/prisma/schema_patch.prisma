@@ -1,0 +1,9 @@
+
+model AdminSetupSession {
+  id        String   @id @default(cuid())
+  status    String   @default("PENDING") // PENDING, AUTHORIZED, COMPLETED
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@map("admin_setup_sessions")
+}

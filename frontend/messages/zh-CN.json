@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "欢迎",
+        "login": "登录",
+        "logout": "退出",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除",
+        "edit": "编辑",
+        "search": "搜索",
+        "loading": "加载中...",
+        "error": "错误",
+        "success": "成功",
+        "confirm": "确认",
+        "yes": "是",
+        "no": "否",
+        "close": "关闭",
+        "add": "添加",
+        "remove": "移除",
+        "update": "更新",
+        "view": "查看",
+        "print": "打印",
+        "export": "导出",
+        "import": "导入",
+        "filter": "筛选",
+        "sort": "排序",
+        "actions": "操作",
+        "details": "详情",
+        "total": "总计",
+        "subtotal": "小计",
+        "date": "日期",
+        "time": "时间",
+        "status": "状态",
+        "active": "活跃",
+        "inactive": "不活跃",
+        "select": "选择",
+        "all": "全部",
+        "none": "无",
+        "language": "语言"
+    },
+    "navigation": {
+        "dashboard": "仪表板",
+        "sales": "销售",
+        "products": "产品",
+        "clients": "客户",
+        "suppliers": "供应商",
+        "stock": "库存",
+        "hr": "人力资源",
+        "finance": "财务",
+        "reports": "报告",
+        "settings": "设置",
+        "help": "帮助"
+    },
+    "auth": {
+        "loginTitle": "登录",
+        "email": "电子邮件",
+        "password": "密码",
+        "rememberMe": "记住我",
+        "forgotPassword": "忘记密码？",
+        "loginButton": "登录",
+        "invalidCredentials": "凭据无效",
+        "welcome": "欢迎来到 Kiasoft",
+        "loginSuccess": "登录成功",
+        "passwordLabel": "[CN] Senha",
+        "accessSystem": "[CN] Acessar Sistema",
+        "accessing": "[CN] Acedendo...",
+        "welcomeSimple": "[CN] Bem-vindo",
+        "enterCredentials": "[CN] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[CN] Email Profissional"
+    },
+    "pos": {
+        "title": "销售点",
+        "addProduct": "添加产品",
+        "total": "总计",
+        "pay": "支付",
+        "discount": "折扣",
+        "customer": "客户",
+        "paymentMethod": "支付方式",
+        "cash": "现金",
+        "card": "卡",
+        "quantity": "数量",
+        "price": "价格",
+        "cart": "购物车",
+        "empty": "空",
+        "checkout": "结账"
+    },
+    "hr": {
+        "employees": "员工",
+        "addEmployee": "添加员工",
+        "salary": "工资",
+        "department": "部门",
+        "position": "职位",
+        "payroll": "工资单",
+        "attendance": "出勤",
+        "leave": "请假",
+        "performance": "绩效"
+    },
+    "finance": {
+        "revenue": "收入",
+        "expense": "支出",
+        "profit": "利润",
+        "loss": "亏损",
+        "balance": "余额",
+        "transaction": "交易",
+        "invoice": "发票",
+        "payment": "付款",
+        "debt": "债务"
+    },
+    "settings": {
+        "general": "常规",
+        "company": "公司",
+        "users": "用户",
+        "security": "安全",
+        "notifications": "通知",
+        "language": "语言",
+        "currency": "货币",
+        "timezone": "时区",
+        "theme": "主题"
+    },
+    "dashboard": {
+        "title": "[CN] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[CN] Visão Geral",
+            "progress": "[CN] Progresso",
+            "tracking": "[CN] Tracking",
+            "reports": "[CN] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[CN] Análise de Vendas",
+                "subtitle": "[CN] Performance mensal de receita",
+                "totalSales": "[CN] Vendas Totais",
+                "previousYear": "[CN] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[CN] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[CN] Progresso da Meta",
+                "remaining": "[CN] Restante"
+            },
+            "distribution": {
+                "title": "[CN] Distribuição",
+                "subtitle": "[CN] Por Categoria",
+                "total": "[CN] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[CN] Despesas Semanais",
+                "subtitle": "[CN] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[CN] Vendas",
+            "expenses": "[CN] Despesas",
+            "distribution": "[CN] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[CN] PRINCIPAL",
+            "purchases": "[CN] COMPRAS & DESPESAS",
+            "management": "[CN] GESTÃO",
+            "finance": "[CN] FINANCEIRO",
+            "hr": "[CN] RECURSOS HUMANOS",
+            "admin": "[CN] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[CN] Dashboard",
+            "sales": "[CN] Vendas & Serviços",
+            "serviceOrders": "[CN] Ordens Serviço",
+            "newExpense": "[CN] Nova Despesa",
+            "history": "[CN] Histórico",
+            "suppliers": "[CN] Fornecedores",
+            "clients": "[CN] Clientes",
+            "products": "[CN] Produtos e Serviços",
+            "archive": "[CN] Arquivo",
+            "overview": "[CN] Visão Geral",
+            "reports": "[CN] Relatórios",
+            "userArchive": "[CN] Arquivo do Usuário",
+            "loans": "[CN] Empréstimos",
+            "requests": "[CN] Solicitações",
+            "closeRegister": "[CN] Fechar Caixa",
+            "employees": "[CN] Funcionários",
+            "salaries": "[CN] Salários & Folhas",
+            "vacations": "[CN] Férias & Faltas",
+            "evaluations": "[CN] Avaliações",
+            "documents": "[CN] Documentos",
+            "settings": "[CN] Configurações",
+            "users": "[CN] Usuários",
+            "compliance": "[CN] Conformidade AGT",
+            "cashReport": "[CN] Relatório de Caixa",
+            "integrity": "[CN] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[CN] Gestão Inteligente.",
+        "subtitle": "[CN] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[CN] Sistema Operacional",
+        "version": "[CN] Versão",
+        "configNetwork": "[CN] Configurar Rede"
+    }
+}

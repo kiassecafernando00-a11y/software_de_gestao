@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[CI] Senha",
+        "accessSystem": "[CI] Acessar Sistema",
+        "accessing": "[CI] Acedendo...",
+        "welcomeSimple": "[CI] Bem-vindo",
+        "enterCredentials": "[CI] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[CI] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[CI] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[CI] Visão Geral",
+            "progress": "[CI] Progresso",
+            "tracking": "[CI] Tracking",
+            "reports": "[CI] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[CI] Análise de Vendas",
+                "subtitle": "[CI] Performance mensal de receita",
+                "totalSales": "[CI] Vendas Totais",
+                "previousYear": "[CI] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[CI] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[CI] Progresso da Meta",
+                "remaining": "[CI] Restante"
+            },
+            "distribution": {
+                "title": "[CI] Distribuição",
+                "subtitle": "[CI] Por Categoria",
+                "total": "[CI] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[CI] Despesas Semanais",
+                "subtitle": "[CI] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[CI] Vendas",
+            "expenses": "[CI] Despesas",
+            "distribution": "[CI] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[CI] PRINCIPAL",
+            "purchases": "[CI] COMPRAS & DESPESAS",
+            "management": "[CI] GESTÃO",
+            "finance": "[CI] FINANCEIRO",
+            "hr": "[CI] RECURSOS HUMANOS",
+            "admin": "[CI] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[CI] Dashboard",
+            "sales": "[CI] Vendas & Serviços",
+            "serviceOrders": "[CI] Ordens Serviço",
+            "newExpense": "[CI] Nova Despesa",
+            "history": "[CI] Histórico",
+            "suppliers": "[CI] Fornecedores",
+            "clients": "[CI] Clientes",
+            "products": "[CI] Produtos e Serviços",
+            "archive": "[CI] Arquivo",
+            "overview": "[CI] Visão Geral",
+            "reports": "[CI] Relatórios",
+            "userArchive": "[CI] Arquivo do Usuário",
+            "loans": "[CI] Empréstimos",
+            "requests": "[CI] Solicitações",
+            "closeRegister": "[CI] Fechar Caixa",
+            "employees": "[CI] Funcionários",
+            "salaries": "[CI] Salários & Folhas",
+            "vacations": "[CI] Férias & Faltas",
+            "evaluations": "[CI] Avaliações",
+            "documents": "[CI] Documentos",
+            "settings": "[CI] Configurações",
+            "users": "[CI] Usuários",
+            "compliance": "[CI] Conformidade AGT",
+            "cashReport": "[CI] Relatório de Caixa",
+            "integrity": "[CI] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[CI] Gestão Inteligente.",
+        "subtitle": "[CI] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[CI] Sistema Operacional",
+        "version": "[CI] Versão",
+        "configNetwork": "[CI] Configurar Rede"
+    }
+}

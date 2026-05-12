@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[BF] Senha",
+        "accessSystem": "[BF] Acessar Sistema",
+        "accessing": "[BF] Acedendo...",
+        "welcomeSimple": "[BF] Bem-vindo",
+        "enterCredentials": "[BF] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[BF] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[BF] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[BF] Visão Geral",
+            "progress": "[BF] Progresso",
+            "tracking": "[BF] Tracking",
+            "reports": "[BF] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[BF] Análise de Vendas",
+                "subtitle": "[BF] Performance mensal de receita",
+                "totalSales": "[BF] Vendas Totais",
+                "previousYear": "[BF] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[BF] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[BF] Progresso da Meta",
+                "remaining": "[BF] Restante"
+            },
+            "distribution": {
+                "title": "[BF] Distribuição",
+                "subtitle": "[BF] Por Categoria",
+                "total": "[BF] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[BF] Despesas Semanais",
+                "subtitle": "[BF] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[BF] Vendas",
+            "expenses": "[BF] Despesas",
+            "distribution": "[BF] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[BF] PRINCIPAL",
+            "purchases": "[BF] COMPRAS & DESPESAS",
+            "management": "[BF] GESTÃO",
+            "finance": "[BF] FINANCEIRO",
+            "hr": "[BF] RECURSOS HUMANOS",
+            "admin": "[BF] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[BF] Dashboard",
+            "sales": "[BF] Vendas & Serviços",
+            "serviceOrders": "[BF] Ordens Serviço",
+            "newExpense": "[BF] Nova Despesa",
+            "history": "[BF] Histórico",
+            "suppliers": "[BF] Fornecedores",
+            "clients": "[BF] Clientes",
+            "products": "[BF] Produtos e Serviços",
+            "archive": "[BF] Arquivo",
+            "overview": "[BF] Visão Geral",
+            "reports": "[BF] Relatórios",
+            "userArchive": "[BF] Arquivo do Usuário",
+            "loans": "[BF] Empréstimos",
+            "requests": "[BF] Solicitações",
+            "closeRegister": "[BF] Fechar Caixa",
+            "employees": "[BF] Funcionários",
+            "salaries": "[BF] Salários & Folhas",
+            "vacations": "[BF] Férias & Faltas",
+            "evaluations": "[BF] Avaliações",
+            "documents": "[BF] Documentos",
+            "settings": "[BF] Configurações",
+            "users": "[BF] Usuários",
+            "compliance": "[BF] Conformidade AGT",
+            "cashReport": "[BF] Relatório de Caixa",
+            "integrity": "[BF] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[BF] Gestão Inteligente.",
+        "subtitle": "[BF] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[BF] Sistema Operacional",
+        "version": "[BF] Versão",
+        "configNetwork": "[BF] Configurar Rede"
+    }
+}

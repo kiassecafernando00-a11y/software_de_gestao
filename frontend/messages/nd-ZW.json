@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[ZW] Senha",
+        "accessSystem": "[ZW] Acessar Sistema",
+        "accessing": "[ZW] Acedendo...",
+        "welcomeSimple": "[ZW] Bem-vindo",
+        "enterCredentials": "[ZW] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[ZW] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[ZW] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[ZW] Visão Geral",
+            "progress": "[ZW] Progresso",
+            "tracking": "[ZW] Tracking",
+            "reports": "[ZW] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[ZW] Análise de Vendas",
+                "subtitle": "[ZW] Performance mensal de receita",
+                "totalSales": "[ZW] Vendas Totais",
+                "previousYear": "[ZW] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[ZW] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[ZW] Progresso da Meta",
+                "remaining": "[ZW] Restante"
+            },
+            "distribution": {
+                "title": "[ZW] Distribuição",
+                "subtitle": "[ZW] Por Categoria",
+                "total": "[ZW] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[ZW] Despesas Semanais",
+                "subtitle": "[ZW] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[ZW] Vendas",
+            "expenses": "[ZW] Despesas",
+            "distribution": "[ZW] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[ZW] PRINCIPAL",
+            "purchases": "[ZW] COMPRAS & DESPESAS",
+            "management": "[ZW] GESTÃO",
+            "finance": "[ZW] FINANCEIRO",
+            "hr": "[ZW] RECURSOS HUMANOS",
+            "admin": "[ZW] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[ZW] Dashboard",
+            "sales": "[ZW] Vendas & Serviços",
+            "serviceOrders": "[ZW] Ordens Serviço",
+            "newExpense": "[ZW] Nova Despesa",
+            "history": "[ZW] Histórico",
+            "suppliers": "[ZW] Fornecedores",
+            "clients": "[ZW] Clientes",
+            "products": "[ZW] Produtos e Serviços",
+            "archive": "[ZW] Arquivo",
+            "overview": "[ZW] Visão Geral",
+            "reports": "[ZW] Relatórios",
+            "userArchive": "[ZW] Arquivo do Usuário",
+            "loans": "[ZW] Empréstimos",
+            "requests": "[ZW] Solicitações",
+            "closeRegister": "[ZW] Fechar Caixa",
+            "employees": "[ZW] Funcionários",
+            "salaries": "[ZW] Salários & Folhas",
+            "vacations": "[ZW] Férias & Faltas",
+            "evaluations": "[ZW] Avaliações",
+            "documents": "[ZW] Documentos",
+            "settings": "[ZW] Configurações",
+            "users": "[ZW] Usuários",
+            "compliance": "[ZW] Conformidade AGT",
+            "cashReport": "[ZW] Relatório de Caixa",
+            "integrity": "[ZW] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[ZW] Gestão Inteligente.",
+        "subtitle": "[ZW] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[ZW] Sistema Operacional",
+        "version": "[ZW] Versão",
+        "configNetwork": "[ZW] Configurar Rede"
+    }
+}

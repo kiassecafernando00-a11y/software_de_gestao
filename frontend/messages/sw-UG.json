@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[UG] Senha",
+        "accessSystem": "[UG] Acessar Sistema",
+        "accessing": "[UG] Acedendo...",
+        "welcomeSimple": "[UG] Bem-vindo",
+        "enterCredentials": "[UG] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[UG] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[UG] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[UG] Visão Geral",
+            "progress": "[UG] Progresso",
+            "tracking": "[UG] Tracking",
+            "reports": "[UG] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[UG] Análise de Vendas",
+                "subtitle": "[UG] Performance mensal de receita",
+                "totalSales": "[UG] Vendas Totais",
+                "previousYear": "[UG] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[UG] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[UG] Progresso da Meta",
+                "remaining": "[UG] Restante"
+            },
+            "distribution": {
+                "title": "[UG] Distribuição",
+                "subtitle": "[UG] Por Categoria",
+                "total": "[UG] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[UG] Despesas Semanais",
+                "subtitle": "[UG] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[UG] Vendas",
+            "expenses": "[UG] Despesas",
+            "distribution": "[UG] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[UG] PRINCIPAL",
+            "purchases": "[UG] COMPRAS & DESPESAS",
+            "management": "[UG] GESTÃO",
+            "finance": "[UG] FINANCEIRO",
+            "hr": "[UG] RECURSOS HUMANOS",
+            "admin": "[UG] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[UG] Dashboard",
+            "sales": "[UG] Vendas & Serviços",
+            "serviceOrders": "[UG] Ordens Serviço",
+            "newExpense": "[UG] Nova Despesa",
+            "history": "[UG] Histórico",
+            "suppliers": "[UG] Fornecedores",
+            "clients": "[UG] Clientes",
+            "products": "[UG] Produtos e Serviços",
+            "archive": "[UG] Arquivo",
+            "overview": "[UG] Visão Geral",
+            "reports": "[UG] Relatórios",
+            "userArchive": "[UG] Arquivo do Usuário",
+            "loans": "[UG] Empréstimos",
+            "requests": "[UG] Solicitações",
+            "closeRegister": "[UG] Fechar Caixa",
+            "employees": "[UG] Funcionários",
+            "salaries": "[UG] Salários & Folhas",
+            "vacations": "[UG] Férias & Faltas",
+            "evaluations": "[UG] Avaliações",
+            "documents": "[UG] Documentos",
+            "settings": "[UG] Configurações",
+            "users": "[UG] Usuários",
+            "compliance": "[UG] Conformidade AGT",
+            "cashReport": "[UG] Relatório de Caixa",
+            "integrity": "[UG] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[UG] Gestão Inteligente.",
+        "subtitle": "[UG] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[UG] Sistema Operacional",
+        "version": "[UG] Versão",
+        "configNetwork": "[UG] Configurar Rede"
+    }
+}

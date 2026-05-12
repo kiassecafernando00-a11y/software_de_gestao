@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[PE] Senha",
+        "accessSystem": "[PE] Acessar Sistema",
+        "accessing": "[PE] Acedendo...",
+        "welcomeSimple": "[PE] Bem-vindo",
+        "enterCredentials": "[PE] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[PE] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[PE] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[PE] Visão Geral",
+            "progress": "[PE] Progresso",
+            "tracking": "[PE] Tracking",
+            "reports": "[PE] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[PE] Análise de Vendas",
+                "subtitle": "[PE] Performance mensal de receita",
+                "totalSales": "[PE] Vendas Totais",
+                "previousYear": "[PE] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[PE] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[PE] Progresso da Meta",
+                "remaining": "[PE] Restante"
+            },
+            "distribution": {
+                "title": "[PE] Distribuição",
+                "subtitle": "[PE] Por Categoria",
+                "total": "[PE] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[PE] Despesas Semanais",
+                "subtitle": "[PE] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[PE] Vendas",
+            "expenses": "[PE] Despesas",
+            "distribution": "[PE] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[PE] PRINCIPAL",
+            "purchases": "[PE] COMPRAS & DESPESAS",
+            "management": "[PE] GESTÃO",
+            "finance": "[PE] FINANCEIRO",
+            "hr": "[PE] RECURSOS HUMANOS",
+            "admin": "[PE] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[PE] Dashboard",
+            "sales": "[PE] Vendas & Serviços",
+            "serviceOrders": "[PE] Ordens Serviço",
+            "newExpense": "[PE] Nova Despesa",
+            "history": "[PE] Histórico",
+            "suppliers": "[PE] Fornecedores",
+            "clients": "[PE] Clientes",
+            "products": "[PE] Produtos e Serviços",
+            "archive": "[PE] Arquivo",
+            "overview": "[PE] Visão Geral",
+            "reports": "[PE] Relatórios",
+            "userArchive": "[PE] Arquivo do Usuário",
+            "loans": "[PE] Empréstimos",
+            "requests": "[PE] Solicitações",
+            "closeRegister": "[PE] Fechar Caixa",
+            "employees": "[PE] Funcionários",
+            "salaries": "[PE] Salários & Folhas",
+            "vacations": "[PE] Férias & Faltas",
+            "evaluations": "[PE] Avaliações",
+            "documents": "[PE] Documentos",
+            "settings": "[PE] Configurações",
+            "users": "[PE] Usuários",
+            "compliance": "[PE] Conformidade AGT",
+            "cashReport": "[PE] Relatório de Caixa",
+            "integrity": "[PE] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[PE] Gestão Inteligente.",
+        "subtitle": "[PE] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[PE] Sistema Operacional",
+        "version": "[PE] Versão",
+        "configNetwork": "[PE] Configurar Rede"
+    }
+}

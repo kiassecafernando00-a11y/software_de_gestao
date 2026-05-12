@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[GB] Senha",
+        "accessSystem": "[GB] Acessar Sistema",
+        "accessing": "[GB] Acedendo...",
+        "welcomeSimple": "[GB] Bem-vindo",
+        "enterCredentials": "[GB] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[GB] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[GB] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[GB] Visão Geral",
+            "progress": "[GB] Progresso",
+            "tracking": "[GB] Tracking",
+            "reports": "[GB] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[GB] Análise de Vendas",
+                "subtitle": "[GB] Performance mensal de receita",
+                "totalSales": "[GB] Vendas Totais",
+                "previousYear": "[GB] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[GB] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[GB] Progresso da Meta",
+                "remaining": "[GB] Restante"
+            },
+            "distribution": {
+                "title": "[GB] Distribuição",
+                "subtitle": "[GB] Por Categoria",
+                "total": "[GB] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[GB] Despesas Semanais",
+                "subtitle": "[GB] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[GB] Vendas",
+            "expenses": "[GB] Despesas",
+            "distribution": "[GB] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[GB] PRINCIPAL",
+            "purchases": "[GB] COMPRAS & DESPESAS",
+            "management": "[GB] GESTÃO",
+            "finance": "[GB] FINANCEIRO",
+            "hr": "[GB] RECURSOS HUMANOS",
+            "admin": "[GB] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[GB] Dashboard",
+            "sales": "[GB] Vendas & Serviços",
+            "serviceOrders": "[GB] Ordens Serviço",
+            "newExpense": "[GB] Nova Despesa",
+            "history": "[GB] Histórico",
+            "suppliers": "[GB] Fornecedores",
+            "clients": "[GB] Clientes",
+            "products": "[GB] Produtos e Serviços",
+            "archive": "[GB] Arquivo",
+            "overview": "[GB] Visão Geral",
+            "reports": "[GB] Relatórios",
+            "userArchive": "[GB] Arquivo do Usuário",
+            "loans": "[GB] Empréstimos",
+            "requests": "[GB] Solicitações",
+            "closeRegister": "[GB] Fechar Caixa",
+            "employees": "[GB] Funcionários",
+            "salaries": "[GB] Salários & Folhas",
+            "vacations": "[GB] Férias & Faltas",
+            "evaluations": "[GB] Avaliações",
+            "documents": "[GB] Documentos",
+            "settings": "[GB] Configurações",
+            "users": "[GB] Usuários",
+            "compliance": "[GB] Conformidade AGT",
+            "cashReport": "[GB] Relatório de Caixa",
+            "integrity": "[GB] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[GB] Gestão Inteligente.",
+        "subtitle": "[GB] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[GB] Sistema Operacional",
+        "version": "[GB] Versão",
+        "configNetwork": "[GB] Configurar Rede"
+    }
+}

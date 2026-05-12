@@ -1,0 +1,72 @@
+.tableContainer {
+    width: 100%;
+    overflow-x: auto;
+    background-color: transparent;
+    /* Was white, changing to transparent for Dark Mode */
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    /* Subtle white border */
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+/* Header Styles */
+.thead {
+    background-color: #0f172a;
+    /* Dark Slate Header */
+}
+
+.th {
+    padding: 1rem 1.5rem;
+    font-weight: 800;
+    color: white;
+    /* Explicit White */
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    /* Better readability */
+    border-bottom: 2px solid #3b82f6;
+    /* Bright Blue Accent */
+    white-space: nowrap;
+}
+
+/* Body Styles */
+.tbody {
+    background-color: transparent;
+}
+
+.tr {
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tr:last-child {
+    border-bottom: none;
+}
+
+.tr:hover {
+    background-color: rgba(59, 130, 246, 0.1);
+    /* Blueish tint on hover */
+}
+
+.td {
+    padding: 1rem 1.5rem;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #f8fafc;
+    /* CORRECTED: Bright White text for Dark Mode */
+    text-align: left;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.tr:last-child .td {
+    border-bottom: none;
+}

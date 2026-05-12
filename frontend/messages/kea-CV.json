@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[CV] Senha",
+        "accessSystem": "[CV] Acessar Sistema",
+        "accessing": "[CV] Acedendo...",
+        "welcomeSimple": "[CV] Bem-vindo",
+        "enterCredentials": "[CV] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[CV] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[CV] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[CV] Visão Geral",
+            "progress": "[CV] Progresso",
+            "tracking": "[CV] Tracking",
+            "reports": "[CV] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[CV] Análise de Vendas",
+                "subtitle": "[CV] Performance mensal de receita",
+                "totalSales": "[CV] Vendas Totais",
+                "previousYear": "[CV] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[CV] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[CV] Progresso da Meta",
+                "remaining": "[CV] Restante"
+            },
+            "distribution": {
+                "title": "[CV] Distribuição",
+                "subtitle": "[CV] Por Categoria",
+                "total": "[CV] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[CV] Despesas Semanais",
+                "subtitle": "[CV] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[CV] Vendas",
+            "expenses": "[CV] Despesas",
+            "distribution": "[CV] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[CV] PRINCIPAL",
+            "purchases": "[CV] COMPRAS & DESPESAS",
+            "management": "[CV] GESTÃO",
+            "finance": "[CV] FINANCEIRO",
+            "hr": "[CV] RECURSOS HUMANOS",
+            "admin": "[CV] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[CV] Dashboard",
+            "sales": "[CV] Vendas & Serviços",
+            "serviceOrders": "[CV] Ordens Serviço",
+            "newExpense": "[CV] Nova Despesa",
+            "history": "[CV] Histórico",
+            "suppliers": "[CV] Fornecedores",
+            "clients": "[CV] Clientes",
+            "products": "[CV] Produtos e Serviços",
+            "archive": "[CV] Arquivo",
+            "overview": "[CV] Visão Geral",
+            "reports": "[CV] Relatórios",
+            "userArchive": "[CV] Arquivo do Usuário",
+            "loans": "[CV] Empréstimos",
+            "requests": "[CV] Solicitações",
+            "closeRegister": "[CV] Fechar Caixa",
+            "employees": "[CV] Funcionários",
+            "salaries": "[CV] Salários & Folhas",
+            "vacations": "[CV] Férias & Faltas",
+            "evaluations": "[CV] Avaliações",
+            "documents": "[CV] Documentos",
+            "settings": "[CV] Configurações",
+            "users": "[CV] Usuários",
+            "compliance": "[CV] Conformidade AGT",
+            "cashReport": "[CV] Relatório de Caixa",
+            "integrity": "[CV] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[CV] Gestão Inteligente.",
+        "subtitle": "[CV] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[CV] Sistema Operacional",
+        "version": "[CV] Versão",
+        "configNetwork": "[CV] Configurar Rede"
+    }
+}

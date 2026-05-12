@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Bem-vindo",
+        "login": "Entrar",
+        "logout": "Sair",
+        "save": "Salvar",
+        "cancel": "Cancelar",
+        "delete": "Excluir",
+        "edit": "Editar",
+        "search": "Pesquisar",
+        "loading": "Carregando...",
+        "error": "Erro",
+        "success": "Sucesso",
+        "confirm": "Confirmar",
+        "yes": "Sim",
+        "no": "Não",
+        "close": "Fechar",
+        "add": "Adicionar",
+        "remove": "Remover",
+        "update": "Atualizar",
+        "view": "Ver",
+        "print": "Imprimir",
+        "export": "Exportar",
+        "import": "Importar",
+        "filter": "Filtrar",
+        "sort": "Ordenar",
+        "actions": "Ações",
+        "details": "Detalhes",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Data",
+        "time": "Hora",
+        "status": "Status",
+        "active": "Ativo",
+        "inactive": "Inativo",
+        "select": "Selecionar",
+        "all": "Todos",
+        "none": "Nenhum",
+        "language": "Idioma"
+    },
+    "navigation": {
+        "dashboard": "Painel",
+        "sales": "Vendas",
+        "products": "Produtos",
+        "clients": "Clientes",
+        "suppliers": "Fornecedores",
+        "stock": "Estoque",
+        "hr": "Recursos Humanos",
+        "finance": "Financeiro",
+        "reports": "Relatórios",
+        "settings": "Configurações",
+        "help": "Ajuda"
+    },
+    "auth": {
+        "loginTitle": "Entrar",
+        "email": "E-mail",
+        "password": "Senha",
+        "rememberMe": "Lembrar-me",
+        "forgotPassword": "Esqueceu a senha?",
+        "loginButton": "Entrar",
+        "invalidCredentials": "Credenciais inválidas",
+        "welcome": "Bem-vindo ao Kiasoft",
+        "loginSuccess": "Login efetuado com sucesso",
+        "passwordLabel": "[BR] Senha",
+        "accessSystem": "[BR] Acessar Sistema",
+        "accessing": "[BR] Acedendo...",
+        "welcomeSimple": "[BR] Bem-vindo",
+        "enterCredentials": "[BR] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[BR] Email Profissional"
+    },
+    "pos": {
+        "title": "Ponto de Venda",
+        "addProduct": "Adicionar Produto",
+        "total": "Total",
+        "pay": "Pagar",
+        "discount": "Desconto",
+        "customer": "Cliente",
+        "paymentMethod": "Método de Pagamento",
+        "cash": "Dinheiro",
+        "card": "Cartão",
+        "quantity": "Quantidade",
+        "price": "Preço",
+        "cart": "Carrinho",
+        "empty": "Vazio",
+        "checkout": "Finalizar"
+    },
+    "hr": {
+        "employees": "Funcionários",
+        "addEmployee": "Adicionar Funcionário",
+        "salary": "Salário",
+        "department": "Departamento",
+        "position": "Cargo",
+        "payroll": "Folha de Pagamento",
+        "attendance": "Presença",
+        "leave": "Férias",
+        "performance": "Desempenho"
+    },
+    "finance": {
+        "revenue": "Receita",
+        "expense": "Despesa",
+        "profit": "Lucro",
+        "loss": "Prejuízo",
+        "balance": "Saldo",
+        "transaction": "Transação",
+        "invoice": "Nota Fiscal",
+        "payment": "Pagamento",
+        "debt": "Dívida"
+    },
+    "settings": {
+        "general": "Geral",
+        "company": "Empresa",
+        "users": "Usuários",
+        "security": "Segurança",
+        "notifications": "Notificações",
+        "language": "Idioma",
+        "currency": "Moeda",
+        "timezone": "Fuso Horário",
+        "theme": "Tema"
+    },
+    "dashboard": {
+        "title": "[BR] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[BR] Visão Geral",
+            "progress": "[BR] Progresso",
+            "tracking": "[BR] Tracking",
+            "reports": "[BR] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[BR] Análise de Vendas",
+                "subtitle": "[BR] Performance mensal de receita",
+                "totalSales": "[BR] Vendas Totais",
+                "previousYear": "[BR] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[BR] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[BR] Progresso da Meta",
+                "remaining": "[BR] Restante"
+            },
+            "distribution": {
+                "title": "[BR] Distribuição",
+                "subtitle": "[BR] Por Categoria",
+                "total": "[BR] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[BR] Despesas Semanais",
+                "subtitle": "[BR] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[BR] Vendas",
+            "expenses": "[BR] Despesas",
+            "distribution": "[BR] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[BR] PRINCIPAL",
+            "purchases": "[BR] COMPRAS & DESPESAS",
+            "management": "[BR] GESTÃO",
+            "finance": "[BR] FINANCEIRO",
+            "hr": "[BR] RECURSOS HUMANOS",
+            "admin": "[BR] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[BR] Dashboard",
+            "sales": "[BR] Vendas & Serviços",
+            "serviceOrders": "[BR] Ordens Serviço",
+            "newExpense": "[BR] Nova Despesa",
+            "history": "[BR] Histórico",
+            "suppliers": "[BR] Fornecedores",
+            "clients": "[BR] Clientes",
+            "products": "[BR] Produtos e Serviços",
+            "archive": "[BR] Arquivo",
+            "overview": "[BR] Visão Geral",
+            "reports": "[BR] Relatórios",
+            "userArchive": "[BR] Arquivo do Usuário",
+            "loans": "[BR] Empréstimos",
+            "requests": "[BR] Solicitações",
+            "closeRegister": "[BR] Fechar Caixa",
+            "employees": "[BR] Funcionários",
+            "salaries": "[BR] Salários & Folhas",
+            "vacations": "[BR] Férias & Faltas",
+            "evaluations": "[BR] Avaliações",
+            "documents": "[BR] Documentos",
+            "settings": "[BR] Configurações",
+            "users": "[BR] Usuários",
+            "compliance": "[BR] Conformidade AGT",
+            "cashReport": "[BR] Relatório de Caixa",
+            "integrity": "[BR] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[BR] Gestão Inteligente.",
+        "subtitle": "[BR] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[BR] Sistema Operacional",
+        "version": "[BR] Versão",
+        "configNetwork": "[BR] Configurar Rede"
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "مرحبا",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل الخروج",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "search": "بحث",
+        "loading": "جاري التحميل...",
+        "error": "خطأ",
+        "success": "نجاح",
+        "confirm": "تأكيد",
+        "yes": "نعم",
+        "no": "لا",
+        "close": "إغلاق",
+        "add": "إضافة",
+        "remove": "إزالة",
+        "update": "تحديث",
+        "view": "عرض",
+        "print": "طباعة",
+        "export": "تصدير",
+        "import": "استيراد",
+        "filter": "تصفية",
+        "sort": "ترتيب",
+        "actions": "إجراءات",
+        "details": "التفاصيل",
+        "total": "المجموع",
+        "subtotal": "المجموع الفرعي",
+        "date": "التاريخ",
+        "time": "الوقت",
+        "status": "الحالة",
+        "active": "نشط",
+        "inactive": "غير نشط",
+        "select": "اختيار",
+        "all": "الكل",
+        "none": "لا شيء",
+        "language": "اللغة"
+    },
+    "navigation": {
+        "dashboard": "لوحة التحكم",
+        "sales": "المبيعات",
+        "products": "المنتجات",
+        "clients": "العملاء",
+        "suppliers": "الموردون",
+        "stock": "المخزون",
+        "hr": "الموارد البشرية",
+        "finance": "المالية",
+        "reports": "التقارير",
+        "settings": "الإعدادات",
+        "help": "مساعدة"
+    },
+    "auth": {
+        "loginTitle": "تسجيل الدخول",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "rememberMe": "تذكرني",
+        "forgotPassword": "هل نسيت كلمة المرور؟",
+        "loginButton": "دخول",
+        "invalidCredentials": "بيانات اعتماد غير صالحة",
+        "welcome": "مرحبا بك في Kiasoft",
+        "loginSuccess": "تم تسجيل الدخول بنجاح",
+        "passwordLabel": "[SA] Senha",
+        "accessSystem": "[SA] Acessar Sistema",
+        "accessing": "[SA] Acedendo...",
+        "welcomeSimple": "[SA] Bem-vindo",
+        "enterCredentials": "[SA] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[SA] Email Profissional"
+    },
+    "pos": {
+        "title": "نقطة البيع",
+        "addProduct": "إضافة منتج",
+        "total": "المجموع",
+        "pay": "ادفع",
+        "discount": "خصم",
+        "customer": "العميل",
+        "paymentMethod": "طريقة الدفع",
+        "cash": "نقدا",
+        "card": "بطاقة",
+        "quantity": "الكمية",
+        "price": "السعر",
+        "cart": "العربة",
+        "empty": "فارغ",
+        "checkout": "الخروج"
+    },
+    "hr": {
+        "employees": "الموظفون",
+        "addEmployee": "إضافة موظف",
+        "salary": "الراتب",
+        "department": "القسم",
+        "position": "المنصب",
+        "payroll": "كشف الرواتب",
+        "attendance": "الحضور",
+        "leave": "إجازة",
+        "performance": "الأداء"
+    },
+    "finance": {
+        "revenue": "الإيرادات",
+        "expense": "المصروفات",
+        "profit": "الربح",
+        "loss": "الخسارة",
+        "balance": "الرصيد",
+        "transaction": "معاملة",
+        "invoice": "فاتورة",
+        "payment": "دفع",
+        "debt": "دين"
+    },
+    "settings": {
+        "general": "عام",
+        "company": "الشركة",
+        "users": "المستخدمون",
+        "security": "الأمان",
+        "notifications": "الإشعارات",
+        "language": "اللغة",
+        "currency": "العملة",
+        "timezone": "المنطقة الزمنية",
+        "theme": "المظهر"
+    },
+    "dashboard": {
+        "title": "[SA] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[SA] Visão Geral",
+            "progress": "[SA] Progresso",
+            "tracking": "[SA] Tracking",
+            "reports": "[SA] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[SA] Análise de Vendas",
+                "subtitle": "[SA] Performance mensal de receita",
+                "totalSales": "[SA] Vendas Totais",
+                "previousYear": "[SA] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[SA] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[SA] Progresso da Meta",
+                "remaining": "[SA] Restante"
+            },
+            "distribution": {
+                "title": "[SA] Distribuição",
+                "subtitle": "[SA] Por Categoria",
+                "total": "[SA] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[SA] Despesas Semanais",
+                "subtitle": "[SA] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[SA] Vendas",
+            "expenses": "[SA] Despesas",
+            "distribution": "[SA] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[SA] PRINCIPAL",
+            "purchases": "[SA] COMPRAS & DESPESAS",
+            "management": "[SA] GESTÃO",
+            "finance": "[SA] FINANCEIRO",
+            "hr": "[SA] RECURSOS HUMANOS",
+            "admin": "[SA] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[SA] Dashboard",
+            "sales": "[SA] Vendas & Serviços",
+            "serviceOrders": "[SA] Ordens Serviço",
+            "newExpense": "[SA] Nova Despesa",
+            "history": "[SA] Histórico",
+            "suppliers": "[SA] Fornecedores",
+            "clients": "[SA] Clientes",
+            "products": "[SA] Produtos e Serviços",
+            "archive": "[SA] Arquivo",
+            "overview": "[SA] Visão Geral",
+            "reports": "[SA] Relatórios",
+            "userArchive": "[SA] Arquivo do Usuário",
+            "loans": "[SA] Empréstimos",
+            "requests": "[SA] Solicitações",
+            "closeRegister": "[SA] Fechar Caixa",
+            "employees": "[SA] Funcionários",
+            "salaries": "[SA] Salários & Folhas",
+            "vacations": "[SA] Férias & Faltas",
+            "evaluations": "[SA] Avaliações",
+            "documents": "[SA] Documentos",
+            "settings": "[SA] Configurações",
+            "users": "[SA] Usuários",
+            "compliance": "[SA] Conformidade AGT",
+            "cashReport": "[SA] Relatório de Caixa",
+            "integrity": "[SA] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[SA] Gestão Inteligente.",
+        "subtitle": "[SA] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[SA] Sistema Operacional",
+        "version": "[SA] Versão",
+        "configNetwork": "[SA] Configurar Rede"
+    }
+}

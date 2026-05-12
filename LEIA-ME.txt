@@ -1,0 +1,65 @@
+===========================================
+   KIASOFT - Sistema de Gestão v0.3.3
+===========================================
+
+BEM-VINDO!
+
+Este é o seu novo sistema Kiasoft. Siga os passos abaixo para começar:
+
+╔══════════════════════════════════════════════════════════════════╗
+║                    INSTRUÇÕES DE INSTALAÇÃO                      ║
+╚══════════════════════════════════════════════════════════════════╝
+
+1. PREPARAÇÃO (Anti-Vírus):
+   ⚠️ MUITO IMPORTANTE:
+   Devido à natureza portátil deste software, alguns antivírus (como o Windows Defender)
+   podem bloquear ou apagar arquivos falsamente.
+   
+   - Se arquivos sumirem ou o sistema não abrir:
+   - Adicione a pasta "Distribuicao" às EXCLUSÕES do seu antivírus.
+
+
+2. INSTALAÇÃO (Novo Cliente):
+   ---------------------------------
+   ✓ Descompacte o arquivo ZIP completamente.
+   ✓ Entre na pasta "Distribuicao".
+   ✓ Execute: criar_atalho.bat
+   ✓ Clique no ícone "Kiasoft Gestão" criado no Desktop.
+   ✓ Configure sua empresa em /setup.
+
+
+3. ATUALIZAÇÃO (Cliente Existente):
+   ---------------------------------
+   ⚠️ IMPORTANTE: PRESERVE SEU BANCO DE DADOS!
+   
+   a) ANTES de substituir a pasta antiga:
+      • Localize o arquivo "dev.db" dentro da pasta "prisma"
+      • Copie "dev.db" para um local seguro (Desktop, por exemplo)
+   
+   b) Apague a pasta antiga e coloque esta nova pasta "Distribuicao"
+   
+   c) DEPOIS de colocar a nova pasta:
+      • Cole o arquivo "dev.db" (que você salvou) de volta em:
+        Distribuicao\prisma\dev.db
+        (substituindo o arquivo, se existir)
+   
+   d) Execute "criar_atalho.bat" e use o sistema normalmente.
+      • O sistema atualizará seu banco de dados automaticamente.
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                    RESOLUÇÃO DE PROBLEMAS                        ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Erro: "O sistema não conseguiu localizar..."
+→ O antivírus pode ter apagado arquivos. Restaure da lixeira ou descompacte novamente com o antivírus pausado.
+
+Erro: "Porta 3000 já em uso"
+→ Outro programa está usando a porta. Reinicie o computador.
+
+Janela fecha imediatamente
+→ Verifique se todos os arquivos (node.exe, server.js) estão na pasta.
+
+===========================================
+        Obrigado por usar Kiasoft!
+===========================================

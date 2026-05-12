@@ -1,0 +1,445 @@
+{
+    "common": {
+        "welcome": "Bem-vindo",
+        "login": "Entrar",
+        "logout": "Sair",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "delete": "Eliminar",
+        "edit": "Editar",
+        "search": "Pesquisar",
+        "loading": "A carregar...",
+        "error": "Erro",
+        "success": "Sucesso",
+        "confirm": "Confirmar",
+        "yes": "Sim",
+        "no": "Não",
+        "close": "Fechar",
+        "add": "Adicionar",
+        "remove": "Remover",
+        "update": "Atualizar",
+        "view": "Ver",
+        "print": "Imprimir",
+        "export": "Exportar",
+        "import": "Importar",
+        "filter": "Filtrar",
+        "sort": "Ordenar",
+        "actions": "Ações",
+        "details": "Detalhes",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Data",
+        "time": "Hora",
+        "status": "Estado",
+        "active": "Ativo",
+        "inactive": "Inativo",
+        "select": "Selecionar",
+        "all": "Todos",
+        "none": "Nenhum",
+        "language": "Idioma",
+        "title": "Título",
+        "currency": "Moeda"
+    },
+    "dashboard": {
+        "title": "ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "Visão Geral",
+            "progress": "Progresso",
+            "tracking": "Tracking",
+            "reports": "Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "Análise de Vendas",
+                "subtitle": "Performance mensal de receita",
+                "totalSales": "Vendas Totais",
+                "previousYear": "Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "Progresso da Meta",
+                "remaining": "Restante"
+            },
+            "distribution": {
+                "title": "Distribuição",
+                "subtitle": "Por Categoria",
+                "total": "Total"
+            },
+            "weeklyExpenses": {
+                "title": "Despesas Semanais",
+                "subtitle": "Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "Vendas",
+            "expenses": "Despesas",
+            "distribution": "Distribuição"
+        }
+    },
+    "navigation": {
+        "dashboard": "Painel",
+        "sales": "Vendas",
+        "products": "Produtos",
+        "clients": "Clientes",
+        "suppliers": "Fornecedores",
+        "stock": "Estoque",
+        "hr": "Recursos Humanos",
+        "finance": "Financeiro",
+        "reports": "Relatórios",
+        "settings": "Configurações",
+        "help": "Ajuda"
+    },
+    "sidebar": {
+        "groups": {
+            "main": "PRINCIPAL",
+            "purchases": "COMPRAS & DESPESAS",
+            "management": "GESTÃO",
+            "finance": "FINANCEIRO",
+            "hr": "RECURSOS HUMANOS",
+            "admin": "ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "Dashboard",
+            "sales": "Vendas & Serviços",
+            "serviceOrders": "Ordens Serviço",
+            "newExpense": "Nova Despesa",
+            "history": "Histórico",
+            "suppliers": "Fornecedores",
+            "clients": "Clientes",
+            "products": "Produtos e Serviços",
+            "archive": "Arquivo",
+            "overview": "Visão Geral",
+            "reports": "Relatórios",
+            "userArchive": "Arquivo do Usuário",
+            "loans": "Empréstimos",
+            "requests": "Solicitações",
+            "closeRegister": "Fechar Caixa",
+            "employees": "Funcionários",
+            "salaries": "Salários & Folhas",
+            "vacations": "Férias & Faltas",
+            "evaluations": "Avaliações",
+            "documents": "Documentos",
+            "settings": "Configurações",
+            "users": "Usuários",
+            "compliance": "Conformidade AGT",
+            "cashReport": "Relatório de Caixa",
+            "integrity": "Integridade"
+        }
+    },
+    "auth": {
+        "loginTitle": "Iniciar Sessão",
+        "email": "Email",
+        "password": "Palavra-passe",
+        "passwordLabel": "Senha",
+        "rememberMe": "Lembrar-me",
+        "forgotPassword": "Esqueceu a palavra-passe?",
+        "loginButton": "Entrar",
+        "accessSystem": "Acessar Sistema",
+        "accessing": "Acedendo...",
+        "invalidCredentials": "Credenciais inválidas",
+        "welcome": "Bem-vindo ao Kiasoft",
+        "welcomeSimple": "Bem-vindo",
+        "enterCredentials": "Entre com suas credenciais para continuar.",
+        "professionalEmail": "Email Profissional",
+        "loginSuccess": "Login efetuado com sucesso"
+    },
+    "loginMarketing": {
+        "title": "Gestão Inteligente.",
+        "subtitle": "Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "Sistema Operacional",
+        "version": "Versão",
+        "configNetwork": "Configurar Rede"
+    },
+    "pos": {
+        "title": "Ponto de Venda",
+        "addProduct": "Adicionar Produto",
+        "searchPlaceholder": "Buscar produtos...",
+        "cart": "Carrinho",
+        "checkout": "Finalizar Venda",
+        "total": "Total",
+        "quantity": "Qtd",
+        "price": "Preço",
+        "emptyCart": "Carrinho vazio",
+        "payment": "Pagamento",
+        "cash": "Dinheiro",
+        "card": "Multicaixa",
+        "success": "Venda realizada com sucesso!",
+        "cancel": "Cancelar"
+    },
+    "serviceOrders": {
+        "title": "Ordens de Serviço",
+        "subtitle": "Gestão de serviços, instalações e produção",
+        "newOrder": "Nova O.S.",
+        "searchPlaceholder": "Buscar por cliente, descrição ou status...",
+        "formTitle": "Registro de Serviço",
+        "client": "Cliente",
+        "details": "Detalhes",
+        "selectClient": "Selecione o Cliente...",
+        "priority": "Prioridade",
+        "description": "Descrição do Serviço",
+        "descriptionPlaceholder": "Ex: Instalação de Placa em Lona 5m x 2m",
+        "deadline": "Prazo de Entrega",
+        "notes": "Observações Internas",
+        "notesPlaceholder": "Medidas, materiais, equipe...",
+        "save": "Criar Ordem",
+        "cancel": "Cancelar",
+        "status": "Status",
+        "id": "ID",
+        "priorities": {
+            "LOW": "Baixa",
+            "NORMAL": "Normal",
+            "HIGH": "Alta",
+            "URGENT": "Urgente"
+        },
+        "statuses": {
+            "PENDING": "Pendente",
+            "IN_PROGRESS": "Em Andamento",
+            "COMPLETED": "Concluído",
+            "CANCELED": "Cancelado"
+        },
+        "empty": "Nenhuma O.S. encontrada."
+    },
+    "archive": {
+        "title": "Arquivo de Faturas",
+        "subtitle": "Navegue pelo histórico de vendas organizadas por dia.",
+        "searchPlaceholder": "Buscar data, dia ou mês...",
+        "headerTitle": "Histórico do Sistema",
+        "invoices": "Faturas",
+        "total": "Total",
+        "empty": "Nenhum registro encontrado para os filtros selecionados.",
+        "totalBilled": "Total Faturado",
+        "documents": "Documentos",
+        "allYears": "Todos os Anos",
+        "allMonths": "Todos os Meses",
+        "always": "Sempre",
+        "daysRegistered": "dias registrados",
+        "viewEntries": "Ver faturas do dia"
+    },
+    "financial": {
+        "title": "Financeiro",
+        "subtitle": "Controle completo de fluxo de caixa",
+        "newIncome": "Nova Receita",
+        "newExpense": "Nova Despesa",
+        "totalIncome": "Receitas Totais",
+        "totalExpense": "Despesas Totais",
+        "currentBalance": "Saldo Atual",
+        "tabs": {
+            "transactions": "Extrato (Transações)",
+            "payables": "Contas a Pagar",
+            "receivables": "Contas a Receber"
+        },
+        "filters": "Filtros e Pesquisa",
+        "searchPlaceholder": "Buscar...",
+        "table": {
+            "date": "Data",
+            "description": "Descrição",
+            "category": "Categoria",
+            "amount": "Valor",
+            "type": "Tipo",
+            "origin": "Origem",
+            "status": "Status",
+            "dueDate": "Vencimento",
+            "supplier": "Fornecedor",
+            "total": "Total",
+            "remaining": "Restante",
+            "action": "Ação",
+            "invoice": "Fatura",
+            "client": "Cliente"
+        },
+        "types": {
+            "INCOME": "Receita",
+            "EXPENSE": "Despesa"
+        },
+        "actions": {
+            "pay": "Pagar",
+            "receive": "Receber",
+            "save": "Salvar",
+            "cancel": "Cancelar",
+            "confirm": "Confirmar"
+        },
+        "modals": {
+            "newIncomeTitle": "Nova Receita",
+            "newExpenseTitle": "Nova Despesa",
+            "paymentTitle": "Realizar Pagamento",
+            "receiveTitle": "Receber Pagamento"
+        },
+        "requests": {
+            "title": "Solicitações de Despesa",
+            "subtitle": "Gestão de pedidos de verba e reembolsos corporativos",
+            "newRequest": "NOVA SOLICITAÇÃO",
+            "cancelButton": "CANCELAR",
+            "confirmButton": "Confirmar Envio",
+            "searchPlaceholder": "Pesquisar por descrição, solicitante ou categoria...",
+            "empty": "Nenhuma solicitação encontrada",
+            "emptyTitle": "Nenhuma solicitação registrada",
+            "emptySubtitle": "Todas as suas solicitações de despesa aparecerão aqui.",
+            "emptySearchTitle": "Nenhuma solicitação encontrada",
+            "emptySearchSubtitle": "Tente buscar por outro termo.",
+            "form": {
+                "title": "Dados da Solicitação",
+                "amount": "Valor Estimado (Kz)",
+                "date": "Data Necessária",
+                "category": "Categoria",
+                "description": "Descrição Detalhada",
+                "descriptionPlaceholder": "Especifique o motivo da despesa..."
+            },
+            "table": {
+                "date": "Data",
+                "description": "Descrição",
+                "requester": "Solicitante",
+                "category": "Categoria",
+                "amount": "Valor",
+                "status": "Status",
+                "actions": "Acções"
+            },
+            "status": {
+                "COMPLETED": "Aprovado",
+                "REJECTED": "Rejeitado",
+                "PENDING": "Pendente",
+                "CANCELLED": "Anulado"
+            },
+            "categories": {
+                "operational": "Despesa Operacional",
+                "food": "Alimentação",
+                "transport": "Transporte",
+                "office": "Material de Escritório",
+                "reimbursement": "Reembolso",
+                "other": "Outros"
+            },
+            "alerts": {
+                "success": "Solicitação enviada com sucesso!",
+                "error": "Erro ao enviar solicitação.",
+                "processError": "Erro ao processar solicitação.",
+                "cancelConfirm": "Tem certeza que deseja ANULAR esta despesa? O valor será retornado ao caixa."
+            }
+        }
+    },
+    "loans": {
+        "title": "Empréstimos Agrupados",
+        "subtitle": "Gestão consolidada por beneficiário",
+        "newLoan": "Novo Empréstimo",
+        "totalLent": "Total Emprestado",
+        "received": "Recebido",
+        "pending": "Pendente",
+        "searchPlaceholder": "Pesquisar Beneficiário...",
+        "table": {
+            "beneficiary": "Beneficiário",
+            "totalDebt": "Dívida Total",
+            "paidAmount": "Valor Pago",
+            "remaining": "Restante",
+            "status": "Status",
+            "actions": "Ações",
+            "date": "Data",
+            "originalAmount": "Valor Original"
+        },
+        "status": {
+            "paid": "QUITADO",
+            "inDebt": "EM DÍVIDA",
+            "paid_status": "PAGO",
+            "pending_status": "PENDENTE"
+        },
+        "actions": {
+            "repay": "DEVOLVER",
+            "back": "Voltar",
+            "cancel": "Cancelar",
+            "confirm": "Confirmar Empréstimo",
+            "confirmPayment": "CONFIRMAR PAGAMENTO",
+            "confirmDeleteLoan": "Tem certeza que deseja eliminar este empréstimo?"
+        },
+        "history": "Histórico de Empréstimos de {name}",
+        "modals": {
+            "repaymentTitle": "Devolução de {name}",
+            "remainingDebt": "Dívida Total Restante",
+            "repayAmount": "Quanto vai devolver hoje?",
+            "repayDate": "Data da Devolução",
+            "useCashDrawer": "Entrar no Caixa?",
+            "paymentMethod": "Método de Pagamento",
+            "cashDrawerNote": "O valor entrará como <highlight>Entrada em Caixa</highlight> na data selecionada.",
+            "deleteTitle": "Eliminar Empréstimo",
+            "deleteMessage": "Como deseja tratar o valor deste empréstimo? Se foi um erro de saída de caixa, devolva ao caixa para corrigir o saldo."
+        },
+        "new": {
+            "title": "Novo Empréstimo",
+            "details": "Detalhes do Empréstimo",
+            "type": "Tipo",
+            "beneficiary": "Beneficiário",
+            "amount": "Valor (AOA)",
+            "interest": "Juros (Opcional)",
+            "date": "Data do Empréstimo",
+            "paymentStart": "Início do Pagamento",
+            "notes": "Observações",
+            "deductCash": "Deduzir valor do Caixa Atual?",
+            "deductCashNote": "Se marcado, o valor sairá do seu fecho de caixa como despesa.",
+            "types": {
+                "client": "Cliente",
+                "employee": "Funcionário",
+                "other": "Outro (Manual)"
+            },
+            "placeholders": {
+                "name": "Nome do Beneficiário",
+                "select": "Selecione...",
+                "notes": "Notas opcionais..."
+            }
+        }
+    },
+    "hr": {
+        "employees": "Funcionários",
+        "addEmployee": "Adicionar Funcionário",
+        "salary": "Salário",
+        "department": "Departamento",
+        "position": "Cargo",
+        "payroll": "Folha de Pagamento",
+        "attendance": "Assiduidade",
+        "leave": "Férias",
+        "performance": "Desempenho"
+    },
+    "finance": {
+        "revenue": "Receita",
+        "expense": "Despesa",
+        "profit": "Lucro",
+        "loss": "Perda",
+        "balance": "Saldo",
+        "transaction": "Transação",
+        "invoice": "Fatura",
+        "payment": "Pagamento",
+        "debt": "Dívida"
+    },
+    "settings": {
+        "general": "Geral",
+        "company": "Empresa",
+        "users": "Utilizadores",
+        "security": "Segurança",
+        "notifications": "Notificações",
+        "language": "Idioma",
+        "currency": "Moeda",
+        "timezone": "Fuso Horário",
+        "theme": "Tema"
+    },
+    "treasury": {
+        "title": "Tesouraria",
+        "subtitle": "Gestão de Ativos e Liquidez Bancária",
+        "newAccount": "Nova Conta Bancária",
+        "bankLiquidity": "Liquidez Bancária",
+        "cashBalance": "Saldo em Caixa",
+        "forecast": "Projeção (30 dias)",
+        "syncing": "Sincronizando ativos...",
+        "noAssets": "Sem ativos financeiros",
+        "searchPlaceholder": "Buscar conta ou banco...",
+        "viewMovements": "Ver Movimentos",
+        "bankIban": "Banco / IBAN",
+        "branch": "Filial",
+        "currentBalance": "Saldo Atual",
+        "actions": "Ações",
+        "onlineNow": "Online agora",
+        "manualReconciliation": "Reconciliação manual",
+        "trendFlow": "Fluxo de tendência",
+        "editAccount": "Editar Conta Bancária",
+        "accountTitle": "Título da Conta",
+        "bankInstitution": "Instituição / Banco",
+        "initialBalance": "Saldo Inicial",
+        "confirmCreate": "Confirmar e Criar",
+        "saveChanges": "Salvar Alterações"
+    }
+}

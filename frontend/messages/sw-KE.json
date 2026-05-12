@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Karibu",
+        "login": "Ingia",
+        "logout": "Toka",
+        "save": "Hifadhi",
+        "cancel": "Ghairi",
+        "delete": "Futa",
+        "edit": "Hariri",
+        "search": "Tafuta",
+        "loading": "Inapakia...",
+        "error": "Kosa",
+        "success": "Mafanikio",
+        "confirm": "Thibitisha",
+        "yes": "Ndiyo",
+        "no": "Hapana",
+        "close": "Funga",
+        "add": "Ongeza",
+        "remove": "Ondoa",
+        "update": "Sasisha",
+        "view": "Ona",
+        "print": "Chapisha",
+        "export": "Toa",
+        "import": "Leta",
+        "filter": "Chuja",
+        "sort": "Panga",
+        "actions": "Vitendo",
+        "details": "Maelezo",
+        "total": "Jumla",
+        "subtotal": "Jumla Ndogo",
+        "date": "Tarehe",
+        "time": "Muda",
+        "status": "Hali",
+        "active": "Hai",
+        "inactive": "Si Hai",
+        "select": "Chagua",
+        "all": "Yote",
+        "none": "Hamna",
+        "language": "Lugha"
+    },
+    "navigation": {
+        "dashboard": "Dashibodi",
+        "sales": "Mauzo",
+        "products": "Bidhaa",
+        "clients": "Wateja",
+        "suppliers": "Wasambazaji",
+        "stock": "Hifadhi",
+        "hr": "Rasilimali Watu",
+        "finance": "Fedha",
+        "reports": "Ripoti",
+        "settings": "Mipangilio",
+        "help": "Msaada"
+    },
+    "auth": {
+        "loginTitle": "Ingia",
+        "email": "Barua Pepe",
+        "password": "Nywila",
+        "rememberMe": "Nikumbuke",
+        "forgotPassword": "Umesahau nywila?",
+        "loginButton": "Ingia",
+        "invalidCredentials": "Taarifa si sahihi",
+        "welcome": "Karibu Kiasoft",
+        "loginSuccess": "Umeingia kwa mafanikio",
+        "passwordLabel": "[KE] Senha",
+        "accessSystem": "[KE] Acessar Sistema",
+        "accessing": "[KE] Acedendo...",
+        "welcomeSimple": "[KE] Bem-vindo",
+        "enterCredentials": "[KE] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[KE] Email Profissional"
+    },
+    "pos": {
+        "title": "Sehemu ya Mauzo",
+        "addProduct": "Ongeza Bidhaa",
+        "total": "Jumla",
+        "pay": "Lipa",
+        "discount": "Punguzo",
+        "customer": "Mteja",
+        "paymentMethod": "Njia ya Malipo",
+        "cash": "Taslimu",
+        "card": "Kadi",
+        "quantity": "Idadi",
+        "price": "Bei",
+        "cart": "Kikapu",
+        "empty": "Tupu",
+        "checkout": "Maliza"
+    },
+    "hr": {
+        "employees": "Wafanyakazi",
+        "addEmployee": "Ongeza Mfanyakazi",
+        "salary": "Mshahara",
+        "department": "Idara",
+        "position": "Nafasi",
+        "payroll": "Mshahara",
+        "attendance": "Mahudhurio",
+        "leave": "Likizo",
+        "performance": "Utendaji"
+    },
+    "finance": {
+        "revenue": "Mapato",
+        "expense": "Matumizi",
+        "profit": "Faida",
+        "loss": "Hasara",
+        "balance": "Salio",
+        "transaction": "Muamala",
+        "invoice": "Ankara",
+        "payment": "Malipo",
+        "debt": "Deni"
+    },
+    "settings": {
+        "general": "Jumla",
+        "company": "Kampuni",
+        "users": "Watumiaji",
+        "security": "Usalama",
+        "notifications": "Arifa",
+        "language": "Lugha",
+        "currency": "Sarafu",
+        "timezone": "Saa za Eneo",
+        "theme": "Mandhari"
+    },
+    "dashboard": {
+        "title": "[KE] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[KE] Visão Geral",
+            "progress": "[KE] Progresso",
+            "tracking": "[KE] Tracking",
+            "reports": "[KE] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[KE] Análise de Vendas",
+                "subtitle": "[KE] Performance mensal de receita",
+                "totalSales": "[KE] Vendas Totais",
+                "previousYear": "[KE] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[KE] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[KE] Progresso da Meta",
+                "remaining": "[KE] Restante"
+            },
+            "distribution": {
+                "title": "[KE] Distribuição",
+                "subtitle": "[KE] Por Categoria",
+                "total": "[KE] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[KE] Despesas Semanais",
+                "subtitle": "[KE] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[KE] Vendas",
+            "expenses": "[KE] Despesas",
+            "distribution": "[KE] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[KE] PRINCIPAL",
+            "purchases": "[KE] COMPRAS & DESPESAS",
+            "management": "[KE] GESTÃO",
+            "finance": "[KE] FINANCEIRO",
+            "hr": "[KE] RECURSOS HUMANOS",
+            "admin": "[KE] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[KE] Dashboard",
+            "sales": "[KE] Vendas & Serviços",
+            "serviceOrders": "[KE] Ordens Serviço",
+            "newExpense": "[KE] Nova Despesa",
+            "history": "[KE] Histórico",
+            "suppliers": "[KE] Fornecedores",
+            "clients": "[KE] Clientes",
+            "products": "[KE] Produtos e Serviços",
+            "archive": "[KE] Arquivo",
+            "overview": "[KE] Visão Geral",
+            "reports": "[KE] Relatórios",
+            "userArchive": "[KE] Arquivo do Usuário",
+            "loans": "[KE] Empréstimos",
+            "requests": "[KE] Solicitações",
+            "closeRegister": "[KE] Fechar Caixa",
+            "employees": "[KE] Funcionários",
+            "salaries": "[KE] Salários & Folhas",
+            "vacations": "[KE] Férias & Faltas",
+            "evaluations": "[KE] Avaliações",
+            "documents": "[KE] Documentos",
+            "settings": "[KE] Configurações",
+            "users": "[KE] Usuários",
+            "compliance": "[KE] Conformidade AGT",
+            "cashReport": "[KE] Relatório de Caixa",
+            "integrity": "[KE] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[KE] Gestão Inteligente.",
+        "subtitle": "[KE] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[KE] Sistema Operacional",
+        "version": "[KE] Versão",
+        "configNetwork": "[KE] Configurar Rede"
+    }
+}

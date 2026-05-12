@@ -1,0 +1,65 @@
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    width: 100%;
+}
+
+.label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+    margin-left: 0.25rem;
+    letter-spacing: -0.01em;
+}
+
+.input {
+    height: 2.75rem;
+    padding: 0 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 100%;
+    outline: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.input::placeholder {
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.input:hover:not(:disabled):not(:focus) {
+    border-color: #cbd5e1;
+}
+
+.input:disabled {
+    background-color: #f1f5f9;
+    cursor: not-allowed;
+    color: #94a3b8;
+}
+
+.inputError {
+    border-color: #ef4444;
+}
+
+.inputError:focus {
+    box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.1);
+}
+
+.errorMessage {
+    font-size: 12px;
+    font-weight: 600;
+    color: #ef4444;
+    margin-top: 0.2rem;
+    margin-left: 0.25rem;
+}

@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Binary / Executables
+node.exe
+*.exe
+INSTALADOR/
+Pasta_Ativacao/
+
+# Build and Cache
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment and Secrets
+.env
+.env*
+!.env.example
+*.pem
+*.key
+
+# Database
+*.db
+*.db-journal
+prisma/dev.db
+
+# Logs
+*.log
+dist_log.txt
+server_log.txt
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Agent
+.agent/

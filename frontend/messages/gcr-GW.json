@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[GW] Senha",
+        "accessSystem": "[GW] Acessar Sistema",
+        "accessing": "[GW] Acedendo...",
+        "welcomeSimple": "[GW] Bem-vindo",
+        "enterCredentials": "[GW] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[GW] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[GW] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[GW] Visão Geral",
+            "progress": "[GW] Progresso",
+            "tracking": "[GW] Tracking",
+            "reports": "[GW] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[GW] Análise de Vendas",
+                "subtitle": "[GW] Performance mensal de receita",
+                "totalSales": "[GW] Vendas Totais",
+                "previousYear": "[GW] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[GW] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[GW] Progresso da Meta",
+                "remaining": "[GW] Restante"
+            },
+            "distribution": {
+                "title": "[GW] Distribuição",
+                "subtitle": "[GW] Por Categoria",
+                "total": "[GW] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[GW] Despesas Semanais",
+                "subtitle": "[GW] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[GW] Vendas",
+            "expenses": "[GW] Despesas",
+            "distribution": "[GW] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[GW] PRINCIPAL",
+            "purchases": "[GW] COMPRAS & DESPESAS",
+            "management": "[GW] GESTÃO",
+            "finance": "[GW] FINANCEIRO",
+            "hr": "[GW] RECURSOS HUMANOS",
+            "admin": "[GW] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[GW] Dashboard",
+            "sales": "[GW] Vendas & Serviços",
+            "serviceOrders": "[GW] Ordens Serviço",
+            "newExpense": "[GW] Nova Despesa",
+            "history": "[GW] Histórico",
+            "suppliers": "[GW] Fornecedores",
+            "clients": "[GW] Clientes",
+            "products": "[GW] Produtos e Serviços",
+            "archive": "[GW] Arquivo",
+            "overview": "[GW] Visão Geral",
+            "reports": "[GW] Relatórios",
+            "userArchive": "[GW] Arquivo do Usuário",
+            "loans": "[GW] Empréstimos",
+            "requests": "[GW] Solicitações",
+            "closeRegister": "[GW] Fechar Caixa",
+            "employees": "[GW] Funcionários",
+            "salaries": "[GW] Salários & Folhas",
+            "vacations": "[GW] Férias & Faltas",
+            "evaluations": "[GW] Avaliações",
+            "documents": "[GW] Documentos",
+            "settings": "[GW] Configurações",
+            "users": "[GW] Usuários",
+            "compliance": "[GW] Conformidade AGT",
+            "cashReport": "[GW] Relatório de Caixa",
+            "integrity": "[GW] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[GW] Gestão Inteligente.",
+        "subtitle": "[GW] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[GW] Sistema Operacional",
+        "version": "[GW] Versão",
+        "configNetwork": "[GW] Configurar Rede"
+    }
+}

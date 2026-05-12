@@ -1,0 +1,566 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { Card } from '@/components/ui/Card';
+import { Search, Bell, ShoppingCart, Users, Package, Wallet, TrendingUp, TrendingDown, ArrowUpRight, ArrowDownRight, MoreHorizontal, Settings, FileText, CreditCard, CheckCircle, Shield } from 'lucide-react';
+import Link from 'next/link';
+import { DashboardCharts } from '@/components/dashboard/DashboardCharts';
+import { ExpensesPieChart } from '@/components/dashboard/ExpensesPieChart';
+import { toast } from 'sonner';
+
+export default function Home() {
+  const [stats, setStats] = useState<{
+    clients: number;
+    products: number;
+    income: number;
+    expense: number;
+    prevIncome: number;
+    prevExpense: number;
+    periodIncome: number;
+    periodExpense: number;
+    accessDenied: boolean;
+    unreadNotifications: number;
+    userName: string;
+    logoUrl: string;
+    monthlyRevenue: number[];
+    monthlyExpenses: number[]; // Added
+    expensesByCategory: { category: string; amount: number }[];
+    dailyExpenses: { date: string; amount: number }[];
+    weeklyExpenses: { date: string; amount: number }[];
+    transactions: any[];
+    accountsPayable: number;
+    accountsReceivable: number;
+    totalOverdue: number;
+    accountsReceivable: number;
+    totalOverdue: number;
+    pendingInvoices: any[];
+    role: string; // Added role
+  }>({
+    clients: 0,
+    products: 0,
+    income: 0,
+    expense: 0,
+    prevIncome: 0,
+    prevExpense: 0,
+    periodIncome: 0,
+    periodExpense: 0,
+    accessDenied: false,
+    unreadNotifications: 0,
+    userName: 'Utilizador',
+    logoUrl: '',
+    monthlyRevenue: [],
+    monthlyExpenses: [], // Added
+    expensesByCategory: [],
+    dailyExpenses: [],
+    weeklyExpenses: [],
+    transactions: [],
+    accountsPayable: 0,
+    accountsReceivable: 0,
+    totalOverdue: 0,
+    totalOverdue: 0,
+    pendingInvoices: [],
+    role: 'USER'
+  });
+
+  const fetchStats = () => {
+    Promise.all([
+      fetch('/api/clients').then(r => r.json()),
+      fetch('/api/products').then(r => r.json()),
+      fetch('/api/financeiro').then(r => r.json()),
+      fetch('/api/notifications?unread=true').then(r => r.ok ? r.json() : []),
+      fetch(`/api/settings?_t=${Date.now()}`).then(r => r.json()),
+      fetch('/api/auth/session').then(r => r.json())
+    ]).then(([clients, products, finance, notifications, settings, session]) => {
+
+      const unreadCount = Array.isArray(notifications) ? notifications.filter((n: any) => !n.read).length : 0;
+      const userName = session?.user?.name || 'Utilizador';
+
+      setStats({
+        clients: clients.length || 0,
+        products: products.length || 0,
+        income: finance.summary?.income || 0,
+        expense: finance.summary?.expense || 0,
+        prevIncome: finance.summary?.prevIncome || 0,
+        prevExpense: finance.summary?.prevExpense || 0,
+        periodIncome: finance.summary?.periodIncome || 0,
+        periodExpense: finance.summary?.periodExpense || 0,
+        accessDenied: finance.summary?.accessDenied || false,
+        unreadNotifications: unreadCount,
+        userName: userName,
+        logoUrl: settings?.logoUrl || '',
+        monthlyRevenue: finance.summary?.monthlyRevenue || [],
+        monthlyExpenses: finance.summary?.monthlyExpenses || [], // Added
+        expensesByCategory: finance.summary?.expensesByCategory || [],
+        dailyExpenses: finance.summary?.dailyExpenses || [],
+        weeklyExpenses: finance.summary?.weeklyExpenses || [],
+        transactions: finance.transactions || [],
+        accountsPayable: finance.summary?.accountsPayable || 0,
+        accountsReceivable: finance.summary?.accountsReceivable || 0,
+        totalOverdue: finance.summary?.totalOverdue || 0,
+        totalOverdue: finance.summary?.totalOverdue || 0,
+        pendingInvoices: finance.pendingInvoices || [],
+        role: session?.user?.role || 'USER'
+      });
+    }).catch(err => console.error(err));
+  };
+
+  useEffect(() => {
+    fetchStats();
+  }, []);
+
+  const handleConfirmPayment = async (invoiceId: string) => {
+    if (!confirm('Deseja confirmar o pagamento desta fatura?')) return;
+
+    try {
+      const res = await fetch(`/api/invoices/${invoiceId}/pay`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          paymentMethod: 'CASH', // Default to CASH for quick pay
+          amount: 0 // Pay full remaining
+        })
+      });
+
+      if (res.ok) {
+        toast.success('Pagamento confirmado com sucesso!');
+        fetchStats(); // Refresh dashboard
+      } else {
+        const err = await res.json();
+        toast.error(err.error || 'Erro ao confirmar pagamento');
+      }
+    } catch (error) {
+      console.error(error);
+      toast.error('Erro ao conectar com servidor');
+    }
+  };
+
+
+  // Calculate Growth
+  const calculateGrowth = (current: number, previous: number) => {
+    if (previous === 0) return current > 0 ? 100 : 0;
+    return ((current - previous) / previous) * 100;
+  };
+
+  const incomeGrowth = calculateGrowth(stats.periodIncome, stats.prevIncome);
+  const expenseGrowth = calculateGrowth(stats.periodExpense, stats.prevExpense);
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem', fontFamily: 'var(--font-primary)', color: 'var(--text-primary)' }}>
+
+      {/* Top Bar */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
+          <div>
+            <h1 style={{ fontSize: '1.8rem', fontWeight: 'bold' }}>Olá, {stats.userName}!</h1>
+            <p style={{ color: 'var(--text-secondary)' }}>Visão geral da sua empresa hoje.</p>
+          </div>
+        </div>
+        <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
+
+          {/* Search */}
+          <div style={{ position: 'relative' }}>
+            <Search size={20} style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-secondary)' }} />
+            <input
+              type="text"
+              placeholder="Pesquisar..."
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') {
+                  const val = (e.currentTarget).value;
+                  if (val) window.location.href = `/pesquisa?q=${encodeURIComponent(val)}`;
+                }
+              }}
+              style={{
+                background: 'var(--bg-card)',
+                border: '1px solid var(--border)',
+                padding: '0.8rem 1rem 0.8rem 3rem',
+                borderRadius: '12px',
+                color: 'white',
+                minWidth: '300px',
+                outline: 'none',
+                transition: 'border-color 0.2s'
+              }}
+            />
+          </div>
+
+          {/* Notification Bell */}
+          <a href="/notificacoes" style={{ position: 'relative', padding: '0.8rem', background: 'var(--bg-card)', borderRadius: '12px', color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid var(--border)' }}>
+            <Bell size={20} />
+            {stats.unreadNotifications > 0 && (
+              <span style={{ position: 'absolute', top: -5, right: -5, background: '#ef4444', color: 'white', fontSize: '0.7rem', fontWeight: 'bold', borderRadius: '50%', width: '18px', height: '18px', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '2px solid var(--bg-main)' }}>
+                {stats.unreadNotifications}
+              </span>
+            )}
+          </a>
+        </div>
+      </div>
+
+      {/* Main Metrics Grid - Premium Gradient Style */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1.5rem' }}>
+
+        {/* Metric 1: Revenue (Teal) */}
+        <Card style={{ padding: '1.5rem', background: 'var(--grad-teal)', border: 'none', color: 'white', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', right: '-10px', top: '-10px', opacity: 0.1, transform: 'rotate(15deg)' }}><Wallet size={100} /></div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+            <div style={{ padding: '0.5rem', background: 'rgba(255,255,255,0.2)', borderRadius: '10px' }}><Wallet size={24} /></div>
+            <div style={{ padding: '2px 8px', borderRadius: '12px', background: 'rgba(255,255,255,0.2)', fontSize: '0.75rem', fontWeight: '800' }}>
+              {incomeGrowth >= 0 ? '+' : ''}{incomeGrowth.toFixed(1)}%
+            </div>
+          </div>
+          <div>
+            <span style={{ fontWeight: 500, opacity: 0.9, fontSize: '0.9rem' }}>Receita Total</span>
+            <div style={{ fontSize: '2rem', fontWeight: '800', marginTop: '0.25rem' }}>
+              {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(stats.income)}
+            </div>
+          </div>
+        </Card>
+
+        {/* Metric 2: Expenses (Pink) */}
+        <Card style={{ padding: '1.5rem', background: 'var(--grad-pink)', border: 'none', color: 'white', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', right: '-10px', top: '-10px', opacity: 0.1, transform: 'rotate(15deg)' }}><TrendingDown size={100} /></div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+            <div style={{ padding: '0.5rem', background: 'rgba(255,255,255,0.2)', borderRadius: '10px' }}><TrendingUp size={24} /></div>
+            <div style={{ padding: '2px 8px', borderRadius: '12px', background: 'rgba(255,255,255,0.2)', fontSize: '0.75rem', fontWeight: '800' }}>
+              {expenseGrowth > 0 ? '+' : ''}{expenseGrowth.toFixed(1)}%
+            </div>
+          </div>
+          <div>
+            <span style={{ fontWeight: 500, opacity: 0.9, fontSize: '0.9rem' }}>Despesas</span>
+            <div style={{ fontSize: '2rem', fontWeight: '800', marginTop: '0.25rem' }}>
+              {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(stats.expense)}
+            </div>
+          </div>
+        </Card>
+
+        {/* Metric 3: Active Clients (Blue) */}
+        <Card style={{ padding: '1.5rem', background: 'var(--grad-blue)', border: 'none', color: 'white', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', right: '-10px', top: '-10px', opacity: 0.1, transform: 'rotate(15deg)' }}><Users size={100} /></div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+            <div style={{ padding: '0.5rem', background: 'rgba(255,255,255,0.2)', borderRadius: '10px' }}><Users size={24} /></div>
+          </div>
+          <div>
+            <span style={{ fontWeight: 500, opacity: 0.9, fontSize: '0.9rem' }}>Clientes Ativos</span>
+            <div style={{ fontSize: '2rem', fontWeight: '800', marginTop: '0.25rem' }}>{stats.clients}</div>
+          </div>
+        </Card>
+
+        {/* Metric 4: Products (Purple) */}
+        <Card style={{ padding: '1.5rem', background: 'var(--grad-purple)', border: 'none', color: 'white', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', right: '-10px', top: '-10px', opacity: 0.1, transform: 'rotate(15deg)' }}><Package size={100} /></div>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+            <div style={{ padding: '0.5rem', background: 'rgba(255,255,255,0.2)', borderRadius: '10px' }}><Package size={24} /></div>
+          </div>
+          <div>
+            <span style={{ fontWeight: 500, opacity: 0.9, fontSize: '0.9rem' }}>Produtos em Estoque</span>
+            <div style={{ fontSize: '2rem', fontWeight: '800', marginTop: '0.25rem' }}>{stats.products}</div>
+          </div>
+        </Card>
+
+      </div>
+
+      {/* Main Content Grid: Charts + Side Stats */}
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start' }}>
+
+        {/* Main Chart Section (Takes remaining space) */}
+        <div style={{
+          flex: '1 1 500px', // Grow, Shrink, Basis 500px
+          background: 'var(--bg-card)',
+          backdropFilter: 'blur(10px)',
+          border: '1px solid rgba(255,255,255,0.1)',
+          borderRadius: '16px',
+          padding: '1.5rem',
+          minHeight: '400px'
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
+            <h3 style={{ fontSize: '1.125rem', fontWeight: 'bold', color: 'white', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <TrendingUp size={20} style={{ color: '#3b82f6' }} /> Fluxo de Caixa
+            </h3>
+            <select style={{
+              background: 'rgba(15, 23, 42, 0.6)',
+              border: '1px solid rgba(51, 65, 85, 0.5)',
+              color: '#cbd5e1',
+              fontSize: '0.875rem',
+              borderRadius: '0.5rem',
+              padding: '0.25rem 0.75rem',
+              outline: 'none'
+            }}>
+              <option>Últimos 12 Meses</option>
+            </select>
+          </div>
+          <DashboardCharts monthlyRevenue={stats.monthlyRevenue} monthlyExpenses={stats.monthlyExpenses} />
+        </div>
+
+        {/* Side Panel: Financial Health & Breakdown (Takes fixed width on desktop) */}
+        <div style={{ flex: '0 0 350px', maxWidth: '100%' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+
+            {/* Financial Health Compact Cards */}
+            <div style={{
+              background: 'var(--bg-card)',
+              backdropFilter: 'blur(10px)',
+              border: '1px solid rgba(255,255,255,0.1)',
+              borderRadius: '16px',
+              padding: '4px',
+              overflow: 'hidden'
+            }}>
+              {/* A Receber */}
+              <div style={{
+                padding: '1rem',
+                borderBottom: '1px solid rgba(255,255,255,0.05)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                cursor: 'pointer',
+                transition: 'background 0.2s'
+              }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                  <div style={{
+                    padding: '8px',
+                    background: 'rgba(34, 197, 94, 0.1)',
+                    color: '#22c55e',
+                    borderRadius: '8px',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center'
+                  }}>
+                    <ArrowDownRight size={18} />
+                  </div>
+                  <div>
+                    <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '2px' }}>A Receber</p>
+                    <p style={{ fontWeight: 'bold', color: 'white', fontSize: '1rem' }}>
+                      {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(stats.accountsReceivable)}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* A Pagar */}
+              <div style={{
+                padding: '1rem',
+                borderBottom: '1px solid rgba(255,255,255,0.05)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                cursor: 'pointer',
+                transition: 'background 0.2s'
+              }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                  <div style={{
+                    padding: '8px',
+                    background: 'rgba(239, 68, 68, 0.1)',
+                    color: '#ef4444',
+                    borderRadius: '8px',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center'
+                  }}>
+                    <ArrowUpRight size={18} />
+                  </div>
+                  <div>
+                    <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '2px' }}>A Pagar</p>
+                    <p style={{ fontWeight: 'bold', color: 'white', fontSize: '1rem' }}>
+                      {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(stats.accountsPayable)}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Vencidas */}
+              <div style={{
+                padding: '1rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                cursor: 'pointer',
+                transition: 'background 0.2s'
+              }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                  <div style={{
+                    padding: '8px',
+                    background: 'rgba(249, 115, 22, 0.1)',
+                    color: '#f97316',
+                    borderRadius: '8px',
+                    display: 'flex', alignItems: 'center', justifyContent: 'center'
+                  }}>
+                    <TrendingDown size={18} />
+                  </div>
+                  <div>
+                    <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '2px' }}>Vencidas</p>
+                    <p style={{ fontWeight: 'bold', color: 'white', fontSize: '1rem' }}>
+                      {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(stats.totalOverdue)}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Setup Expenses Pie Chart in a nicer container */}
+            <div style={{
+              background: 'var(--bg-card)',
+              backdropFilter: 'blur(10px)',
+              border: '1px solid rgba(255,255,255,0.1)',
+              borderRadius: '16px',
+              padding: '1.5rem',
+              flex: 1,
+              display: 'flex',
+              flexDirection: 'column'
+            }}>
+              <h3 style={{
+                fontSize: '0.875rem',
+                fontWeight: 'bold',
+                color: '#cbd5e1',
+                marginBottom: '1rem',
+                textTransform: 'uppercase',
+                letterSpacing: '0.05em'
+              }}>Despesas por Categoria</h3>
+              <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <ExpensesPieChart data={stats.expensesByCategory} />
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        {/* Pending Invoices List (The "Confirmation Fields" requested) */}
+        {stats.pendingInvoices.length > 0 && (
+          <Card style={{ padding: '1.5rem', background: 'var(--bg-card)', border: 'none' }}>
+            <h3 style={{ fontSize: '1.25rem', fontWeight: 'bold', marginBottom: '1rem', color: 'white', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <CheckCircle size={20} color="#f59e0b" />
+              Confirmação de Pagamentos Pendentes
+            </h3>
+            <div style={{ overflowX: 'auto' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', color: 'var(--text-primary)', fontSize: '0.95rem' }}>
+                <thead>
+                  <tr style={{ borderBottom: '1px solid var(--border)', textAlign: 'left' }}>
+                    <th style={{ padding: '1rem', fontWeight: '600', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>Fatura</th>
+                    <th style={{ padding: '1rem', fontWeight: '600', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>Cliente</th>
+                    <th style={{ padding: '1rem', fontWeight: '600', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>Data</th>
+                    <th style={{ padding: '1rem', fontWeight: '600', textAlign: 'right', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>Valor Total</th>
+                    <th style={{ padding: '1rem', fontWeight: '600', textAlign: 'right', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>Restante</th>
+                    <th style={{ padding: '1rem', fontWeight: '600', textAlign: 'center', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>Ação</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {stats.pendingInvoices.map((inv, i) => (
+                    <tr key={i} style={{ borderBottom: '1px solid var(--border)', transition: 'background 0.2s' }}>
+                      <td style={{ padding: '1rem', fontWeight: 'bold', color: 'white', verticalAlign: 'middle' }}>{inv.invoiceNo}</td>
+                      <td style={{ padding: '1rem', color: 'var(--text-primary)', verticalAlign: 'middle' }}>{inv.clientName}</td>
+                      <td style={{ padding: '1rem', color: 'var(--text-secondary)', verticalAlign: 'middle' }}>{new Date(inv.date).toLocaleDateString('pt-AO')}</td>
+                      <td style={{ padding: '1rem', textAlign: 'right', fontWeight: '500', verticalAlign: 'middle' }}>
+                        {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(inv.total)}
+                      </td>
+                      <td style={{ padding: '1rem', textAlign: 'right', color: '#f43f5e', fontWeight: 'bold', verticalAlign: 'middle' }}>
+                        {new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(inv.total - inv.paidAmount)}
+                      </td>
+                      <td style={{ padding: '1rem', textAlign: 'center', verticalAlign: 'middle' }}>
+                        <button
+                          onClick={() => handleConfirmPayment(inv.id.toString())}
+                          style={{
+                            padding: '0.6rem 1.2rem',
+                            background: '#10b981',
+                            color: 'white',
+                            border: 'none',
+                            borderRadius: '8px',
+                            cursor: 'pointer',
+                            fontWeight: 'bold',
+                            fontSize: '0.85rem',
+                            boxShadow: '0 2px 4px rgba(0,0,0,0.2)'
+                          }}>
+                          Confirmar
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Card>
+        )}
+
+        {/* Recent Transactions Section */}
+        <div style={{
+          background: 'var(--bg-card)',
+          backdropFilter: 'blur(10px)',
+          border: '1px solid rgba(255,255,255,0.1)',
+          borderRadius: '16px',
+          padding: '1.5rem'
+        }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
+            <h3 style={{ fontSize: '1.125rem', fontWeight: 'bold', color: 'white', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <FileText size={20} style={{ color: '#94a3b8' }} /> Transações Recentes
+            </h3>
+            <a href="/financeiro" style={{ fontSize: '0.875rem', color: '#60a5fa', textDecoration: 'none' }}>Ver todas &rarr;</a>
+          </div>
+
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'separate', borderSpacing: '0 0.5rem', color: 'var(--text-primary)', fontSize: '0.95rem' }}>
+              <thead>
+                <tr style={{ textAlign: 'left' }}>
+                  <th style={{ padding: '0.75rem', fontWeight: '600', color: 'var(--text-secondary)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Descrição</th>
+                  <th style={{ padding: '0.75rem', fontWeight: '600', color: 'var(--text-secondary)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Categoria</th>
+                  <th style={{ padding: '0.75rem', fontWeight: '600', color: 'var(--text-secondary)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Data</th>
+                  <th style={{ padding: '0.75rem', fontWeight: '600', textAlign: 'right', color: 'var(--text-secondary)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Valor</th>
+                  <th style={{ padding: '0.75rem', fontWeight: '600', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.05em', textAlign: 'right' }}>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {stats.transactions.slice(0, 5).map((tx, i) => (
+                  <tr key={i} style={{ background: 'rgba(255,255,255,0.02)', transition: 'background 0.2s' }}>
+                    <td style={{ padding: '1rem', color: 'white', fontWeight: '500', verticalAlign: 'middle', borderRadius: '12px 0 0 12px' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+                        <span style={{ color: '#f1f5f9', fontSize: '0.95rem' }}>{tx.description || (tx.type === 'INCOME' ? 'Venda' : 'Despesa')}</span>
+                        {tx.invoice?.user?.name && (
+                          <span style={{ fontSize: '0.75rem', color: '#64748b', display: 'flex', alignItems: 'center', gap: '4px' }}>
+                            <Users size={12} /> {tx.invoice.user.name}
+                          </span>
+                        )}
+                      </div>
+                    </td>
+                    <td style={{ padding: '1rem', verticalAlign: 'middle' }}>
+                      <span style={{
+                        padding: '0.25rem 0.75rem',
+                        borderRadius: '9999px',
+                        fontSize: '0.75rem',
+                        fontWeight: '500',
+                        border: '1px solid rgba(148, 163, 184, 0.2)',
+                        color: '#cbd5e1',
+                        background: 'rgba(15, 23, 42, 0.4)'
+                      }}>
+                        {tx.category}
+                      </span>
+                    </td>
+                    <td style={{ padding: '1rem', color: 'var(--text-secondary)', verticalAlign: 'middle', fontSize: '0.9rem' }}>
+                      {new Date(tx.date).toLocaleDateString('pt-AO')}
+                    </td>
+                    <td style={{ padding: '1rem', textAlign: 'right', fontWeight: 'bold', fontSize: '1rem', color: tx.type === 'INCOME' ? '#10b981' : '#f43f5e', verticalAlign: 'middle' }}>
+                      {tx.type === 'INCOME' ? '+' : '-'}{new Intl.NumberFormat('pt-AO', { style: 'currency', currency: 'AOA' }).format(tx.amount)}
+                    </td>
+                    <td style={{ padding: '1rem', verticalAlign: 'middle', textAlign: 'right', borderRadius: '0 12px 12px 0' }}>
+                      <span style={{
+                        padding: '0.35rem 0.75rem',
+                        borderRadius: '999px',
+                        fontSize: '0.75rem',
+                        fontWeight: '600',
+                        background: tx.status === 'COMPLETED' ? 'rgba(16, 185, 129, 0.15)' : 'rgba(244, 63, 94, 0.15)',
+                        color: tx.status === 'COMPLETED' ? '#10b981' : '#f43f5e',
+                        border: tx.status === 'COMPLETED' ? '1px solid rgba(16, 185, 129, 0.2)' : '1px solid rgba(244, 63, 94, 0.2)'
+                      }}>
+                        {tx.status === 'COMPLETED' ? 'Concluído' : 'Pendente'}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+                {stats.transactions.length === 0 && (
+                  <tr>
+                    <td colSpan={5} style={{ padding: '4rem', textAlign: 'center', color: 'var(--text-secondary)' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
+                        <FileText size={32} style={{ color: '#475569', marginBottom: '0.5rem' }} />
+                        <p>Nenhuma transação recente.</p>
+                      </div>
+                    </td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,16 @@
+.mainContent {
+    flex: 1;
+    margin-left: 260px;
+    min-height: 100vh;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    transition: margin-left 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+    .mainContent {
+        margin-left: 0;
+        width: 100%;
+        padding-top: 4rem;
+    }
+}

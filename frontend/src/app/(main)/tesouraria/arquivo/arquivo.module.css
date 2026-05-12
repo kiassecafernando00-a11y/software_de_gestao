@@ -1,0 +1,272 @@
+.container {
+    padding: 2.5rem;
+    min-height: 100vh;
+    background: #020617;
+    background-image: radial-gradient(circle at 50% -20%, #1e293b 0%, #0f172a 40%, #020617 100%);
+    color: white;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.titleIcon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.filters {
+    background: rgba(15, 23, 42, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    padding: 1.25rem 2rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3.5rem;
+    backdrop-filter: blur(10px);
+}
+
+.filterGroup {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 0.75rem;
+    padding: 0.5rem 1rem;
+    color: #94a3b8;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.statsGridLower {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.card {
+    background: rgba(15, 23, 42, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(15, 23, 42, 0.5);
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.cardIndicator {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.cardLabel {
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.cardIcon {
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.1;
+    color: white;
+}
+
+.cardValue {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.cardSubtext {
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+/* Specific Card Colors */
+.cardVendas .cardLabel {
+    color: #10b981;
+}
+
+.cardVendas .cardIndicator {
+    background: #10b981;
+}
+
+.cardVendas {
+    border-left: 2px solid rgba(16, 185, 129, 0.2);
+}
+
+.cardDespesas .cardLabel {
+    color: #ef4444;
+}
+
+.cardDespesas .cardIndicator {
+    background: #ef4444;
+}
+
+.cardDespesas {
+    border-left: 2px solid rgba(239, 68, 68, 0.2);
+}
+
+.cardSaldo .cardLabel {
+    color: #3b82f6;
+}
+
+.cardSaldo .cardIndicator {
+    background: #3b82f6;
+}
+
+.cardSaldo {
+    border-left: 2px solid rgba(59, 130, 246, 0.2);
+}
+
+.cardTpa .cardLabel {
+    color: #8b5cf6;
+}
+
+.cardTpa .cardIndicator {
+    background: #8b5cf6;
+}
+
+.cardTpa {
+    border-left: 2px solid rgba(139, 92, 246, 0.2);
+}
+
+.cardDinheiro .cardLabel {
+    color: #10b981;
+}
+
+.cardDinheiro .cardIndicator {
+    background: #10b981;
+}
+
+.cardDinheiro {
+    border-left: 2px solid rgba(16, 185, 129, 0.2);
+}
+
+/* Charts & Table */
+.mainContent {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    background: rgba(15, 23, 42, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 1.25rem;
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #94a3b8;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table thead th {
+    text-align: left;
+    padding: 1rem;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    color: #64748b;
+    border-bottom: 2px solid #3b82f6;
+    letter-spacing: 0.05em;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.table tbody td {
+    padding: 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.tableValue {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.tdDate {
+    color: #f8fafc;
+}
+
+.tdVenda {
+    color: #10b981;
+}
+
+.tdDespesa {
+    color: #ef4444;
+}
+
+.tdSaldo {
+    color: #3b82f6;
+}

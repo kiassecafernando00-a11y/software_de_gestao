@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[MZ] Senha",
+        "accessSystem": "[MZ] Acessar Sistema",
+        "accessing": "[MZ] Acedendo...",
+        "welcomeSimple": "[MZ] Bem-vindo",
+        "enterCredentials": "[MZ] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[MZ] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[MZ] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[MZ] Visão Geral",
+            "progress": "[MZ] Progresso",
+            "tracking": "[MZ] Tracking",
+            "reports": "[MZ] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[MZ] Análise de Vendas",
+                "subtitle": "[MZ] Performance mensal de receita",
+                "totalSales": "[MZ] Vendas Totais",
+                "previousYear": "[MZ] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[MZ] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[MZ] Progresso da Meta",
+                "remaining": "[MZ] Restante"
+            },
+            "distribution": {
+                "title": "[MZ] Distribuição",
+                "subtitle": "[MZ] Por Categoria",
+                "total": "[MZ] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[MZ] Despesas Semanais",
+                "subtitle": "[MZ] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[MZ] Vendas",
+            "expenses": "[MZ] Despesas",
+            "distribution": "[MZ] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[MZ] PRINCIPAL",
+            "purchases": "[MZ] COMPRAS & DESPESAS",
+            "management": "[MZ] GESTÃO",
+            "finance": "[MZ] FINANCEIRO",
+            "hr": "[MZ] RECURSOS HUMANOS",
+            "admin": "[MZ] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[MZ] Dashboard",
+            "sales": "[MZ] Vendas & Serviços",
+            "serviceOrders": "[MZ] Ordens Serviço",
+            "newExpense": "[MZ] Nova Despesa",
+            "history": "[MZ] Histórico",
+            "suppliers": "[MZ] Fornecedores",
+            "clients": "[MZ] Clientes",
+            "products": "[MZ] Produtos e Serviços",
+            "archive": "[MZ] Arquivo",
+            "overview": "[MZ] Visão Geral",
+            "reports": "[MZ] Relatórios",
+            "userArchive": "[MZ] Arquivo do Usuário",
+            "loans": "[MZ] Empréstimos",
+            "requests": "[MZ] Solicitações",
+            "closeRegister": "[MZ] Fechar Caixa",
+            "employees": "[MZ] Funcionários",
+            "salaries": "[MZ] Salários & Folhas",
+            "vacations": "[MZ] Férias & Faltas",
+            "evaluations": "[MZ] Avaliações",
+            "documents": "[MZ] Documentos",
+            "settings": "[MZ] Configurações",
+            "users": "[MZ] Usuários",
+            "compliance": "[MZ] Conformidade AGT",
+            "cashReport": "[MZ] Relatório de Caixa",
+            "integrity": "[MZ] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[MZ] Gestão Inteligente.",
+        "subtitle": "[MZ] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[MZ] Sistema Operacional",
+        "version": "[MZ] Versão",
+        "configNetwork": "[MZ] Configurar Rede"
+    }
+}

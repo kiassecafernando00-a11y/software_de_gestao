@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[AR] Senha",
+        "accessSystem": "[AR] Acessar Sistema",
+        "accessing": "[AR] Acedendo...",
+        "welcomeSimple": "[AR] Bem-vindo",
+        "enterCredentials": "[AR] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[AR] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[AR] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[AR] Visão Geral",
+            "progress": "[AR] Progresso",
+            "tracking": "[AR] Tracking",
+            "reports": "[AR] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[AR] Análise de Vendas",
+                "subtitle": "[AR] Performance mensal de receita",
+                "totalSales": "[AR] Vendas Totais",
+                "previousYear": "[AR] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[AR] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[AR] Progresso da Meta",
+                "remaining": "[AR] Restante"
+            },
+            "distribution": {
+                "title": "[AR] Distribuição",
+                "subtitle": "[AR] Por Categoria",
+                "total": "[AR] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[AR] Despesas Semanais",
+                "subtitle": "[AR] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[AR] Vendas",
+            "expenses": "[AR] Despesas",
+            "distribution": "[AR] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[AR] PRINCIPAL",
+            "purchases": "[AR] COMPRAS & DESPESAS",
+            "management": "[AR] GESTÃO",
+            "finance": "[AR] FINANCEIRO",
+            "hr": "[AR] RECURSOS HUMANOS",
+            "admin": "[AR] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[AR] Dashboard",
+            "sales": "[AR] Vendas & Serviços",
+            "serviceOrders": "[AR] Ordens Serviço",
+            "newExpense": "[AR] Nova Despesa",
+            "history": "[AR] Histórico",
+            "suppliers": "[AR] Fornecedores",
+            "clients": "[AR] Clientes",
+            "products": "[AR] Produtos e Serviços",
+            "archive": "[AR] Arquivo",
+            "overview": "[AR] Visão Geral",
+            "reports": "[AR] Relatórios",
+            "userArchive": "[AR] Arquivo do Usuário",
+            "loans": "[AR] Empréstimos",
+            "requests": "[AR] Solicitações",
+            "closeRegister": "[AR] Fechar Caixa",
+            "employees": "[AR] Funcionários",
+            "salaries": "[AR] Salários & Folhas",
+            "vacations": "[AR] Férias & Faltas",
+            "evaluations": "[AR] Avaliações",
+            "documents": "[AR] Documentos",
+            "settings": "[AR] Configurações",
+            "users": "[AR] Usuários",
+            "compliance": "[AR] Conformidade AGT",
+            "cashReport": "[AR] Relatório de Caixa",
+            "integrity": "[AR] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[AR] Gestão Inteligente.",
+        "subtitle": "[AR] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[AR] Sistema Operacional",
+        "version": "[AR] Versão",
+        "configNetwork": "[AR] Configurar Rede"
+    }
+}

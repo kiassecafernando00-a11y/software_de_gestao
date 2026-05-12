@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[VN] Senha",
+        "accessSystem": "[VN] Acessar Sistema",
+        "accessing": "[VN] Acedendo...",
+        "welcomeSimple": "[VN] Bem-vindo",
+        "enterCredentials": "[VN] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[VN] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[VN] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[VN] Visão Geral",
+            "progress": "[VN] Progresso",
+            "tracking": "[VN] Tracking",
+            "reports": "[VN] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[VN] Análise de Vendas",
+                "subtitle": "[VN] Performance mensal de receita",
+                "totalSales": "[VN] Vendas Totais",
+                "previousYear": "[VN] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[VN] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[VN] Progresso da Meta",
+                "remaining": "[VN] Restante"
+            },
+            "distribution": {
+                "title": "[VN] Distribuição",
+                "subtitle": "[VN] Por Categoria",
+                "total": "[VN] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[VN] Despesas Semanais",
+                "subtitle": "[VN] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[VN] Vendas",
+            "expenses": "[VN] Despesas",
+            "distribution": "[VN] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[VN] PRINCIPAL",
+            "purchases": "[VN] COMPRAS & DESPESAS",
+            "management": "[VN] GESTÃO",
+            "finance": "[VN] FINANCEIRO",
+            "hr": "[VN] RECURSOS HUMANOS",
+            "admin": "[VN] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[VN] Dashboard",
+            "sales": "[VN] Vendas & Serviços",
+            "serviceOrders": "[VN] Ordens Serviço",
+            "newExpense": "[VN] Nova Despesa",
+            "history": "[VN] Histórico",
+            "suppliers": "[VN] Fornecedores",
+            "clients": "[VN] Clientes",
+            "products": "[VN] Produtos e Serviços",
+            "archive": "[VN] Arquivo",
+            "overview": "[VN] Visão Geral",
+            "reports": "[VN] Relatórios",
+            "userArchive": "[VN] Arquivo do Usuário",
+            "loans": "[VN] Empréstimos",
+            "requests": "[VN] Solicitações",
+            "closeRegister": "[VN] Fechar Caixa",
+            "employees": "[VN] Funcionários",
+            "salaries": "[VN] Salários & Folhas",
+            "vacations": "[VN] Férias & Faltas",
+            "evaluations": "[VN] Avaliações",
+            "documents": "[VN] Documentos",
+            "settings": "[VN] Configurações",
+            "users": "[VN] Usuários",
+            "compliance": "[VN] Conformidade AGT",
+            "cashReport": "[VN] Relatório de Caixa",
+            "integrity": "[VN] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[VN] Gestão Inteligente.",
+        "subtitle": "[VN] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[VN] Sistema Operacional",
+        "version": "[VN] Versão",
+        "configNetwork": "[VN] Configurar Rede"
+    }
+}

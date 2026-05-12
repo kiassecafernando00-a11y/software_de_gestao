@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[RW] Senha",
+        "accessSystem": "[RW] Acessar Sistema",
+        "accessing": "[RW] Acedendo...",
+        "welcomeSimple": "[RW] Bem-vindo",
+        "enterCredentials": "[RW] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[RW] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[RW] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[RW] Visão Geral",
+            "progress": "[RW] Progresso",
+            "tracking": "[RW] Tracking",
+            "reports": "[RW] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[RW] Análise de Vendas",
+                "subtitle": "[RW] Performance mensal de receita",
+                "totalSales": "[RW] Vendas Totais",
+                "previousYear": "[RW] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[RW] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[RW] Progresso da Meta",
+                "remaining": "[RW] Restante"
+            },
+            "distribution": {
+                "title": "[RW] Distribuição",
+                "subtitle": "[RW] Por Categoria",
+                "total": "[RW] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[RW] Despesas Semanais",
+                "subtitle": "[RW] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[RW] Vendas",
+            "expenses": "[RW] Despesas",
+            "distribution": "[RW] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[RW] PRINCIPAL",
+            "purchases": "[RW] COMPRAS & DESPESAS",
+            "management": "[RW] GESTÃO",
+            "finance": "[RW] FINANCEIRO",
+            "hr": "[RW] RECURSOS HUMANOS",
+            "admin": "[RW] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[RW] Dashboard",
+            "sales": "[RW] Vendas & Serviços",
+            "serviceOrders": "[RW] Ordens Serviço",
+            "newExpense": "[RW] Nova Despesa",
+            "history": "[RW] Histórico",
+            "suppliers": "[RW] Fornecedores",
+            "clients": "[RW] Clientes",
+            "products": "[RW] Produtos e Serviços",
+            "archive": "[RW] Arquivo",
+            "overview": "[RW] Visão Geral",
+            "reports": "[RW] Relatórios",
+            "userArchive": "[RW] Arquivo do Usuário",
+            "loans": "[RW] Empréstimos",
+            "requests": "[RW] Solicitações",
+            "closeRegister": "[RW] Fechar Caixa",
+            "employees": "[RW] Funcionários",
+            "salaries": "[RW] Salários & Folhas",
+            "vacations": "[RW] Férias & Faltas",
+            "evaluations": "[RW] Avaliações",
+            "documents": "[RW] Documentos",
+            "settings": "[RW] Configurações",
+            "users": "[RW] Usuários",
+            "compliance": "[RW] Conformidade AGT",
+            "cashReport": "[RW] Relatório de Caixa",
+            "integrity": "[RW] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[RW] Gestão Inteligente.",
+        "subtitle": "[RW] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[RW] Sistema Operacional",
+        "version": "[RW] Versão",
+        "configNetwork": "[RW] Configurar Rede"
+    }
+}

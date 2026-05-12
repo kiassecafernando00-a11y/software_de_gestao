@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[KR] Senha",
+        "accessSystem": "[KR] Acessar Sistema",
+        "accessing": "[KR] Acedendo...",
+        "welcomeSimple": "[KR] Bem-vindo",
+        "enterCredentials": "[KR] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[KR] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[KR] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[KR] Visão Geral",
+            "progress": "[KR] Progresso",
+            "tracking": "[KR] Tracking",
+            "reports": "[KR] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[KR] Análise de Vendas",
+                "subtitle": "[KR] Performance mensal de receita",
+                "totalSales": "[KR] Vendas Totais",
+                "previousYear": "[KR] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[KR] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[KR] Progresso da Meta",
+                "remaining": "[KR] Restante"
+            },
+            "distribution": {
+                "title": "[KR] Distribuição",
+                "subtitle": "[KR] Por Categoria",
+                "total": "[KR] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[KR] Despesas Semanais",
+                "subtitle": "[KR] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[KR] Vendas",
+            "expenses": "[KR] Despesas",
+            "distribution": "[KR] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[KR] PRINCIPAL",
+            "purchases": "[KR] COMPRAS & DESPESAS",
+            "management": "[KR] GESTÃO",
+            "finance": "[KR] FINANCEIRO",
+            "hr": "[KR] RECURSOS HUMANOS",
+            "admin": "[KR] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[KR] Dashboard",
+            "sales": "[KR] Vendas & Serviços",
+            "serviceOrders": "[KR] Ordens Serviço",
+            "newExpense": "[KR] Nova Despesa",
+            "history": "[KR] Histórico",
+            "suppliers": "[KR] Fornecedores",
+            "clients": "[KR] Clientes",
+            "products": "[KR] Produtos e Serviços",
+            "archive": "[KR] Arquivo",
+            "overview": "[KR] Visão Geral",
+            "reports": "[KR] Relatórios",
+            "userArchive": "[KR] Arquivo do Usuário",
+            "loans": "[KR] Empréstimos",
+            "requests": "[KR] Solicitações",
+            "closeRegister": "[KR] Fechar Caixa",
+            "employees": "[KR] Funcionários",
+            "salaries": "[KR] Salários & Folhas",
+            "vacations": "[KR] Férias & Faltas",
+            "evaluations": "[KR] Avaliações",
+            "documents": "[KR] Documentos",
+            "settings": "[KR] Configurações",
+            "users": "[KR] Usuários",
+            "compliance": "[KR] Conformidade AGT",
+            "cashReport": "[KR] Relatório de Caixa",
+            "integrity": "[KR] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[KR] Gestão Inteligente.",
+        "subtitle": "[KR] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[KR] Sistema Operacional",
+        "version": "[KR] Versão",
+        "configNetwork": "[KR] Configurar Rede"
+    }
+}

@@ -1,0 +1,202 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "logout": "Logout",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "confirm": "Confirm",
+        "yes": "Yes",
+        "no": "No",
+        "close": "Close",
+        "add": "Add",
+        "remove": "Remove",
+        "update": "Update",
+        "view": "View",
+        "print": "Print",
+        "export": "Export",
+        "import": "Import",
+        "filter": "Filter",
+        "sort": "Sort",
+        "actions": "Actions",
+        "details": "Details",
+        "total": "Total",
+        "subtotal": "Subtotal",
+        "date": "Date",
+        "time": "Time",
+        "status": "Status",
+        "active": "Active",
+        "inactive": "Inactive",
+        "select": "Select",
+        "all": "All",
+        "none": "None",
+        "language": "Language"
+    },
+    "navigation": {
+        "dashboard": "Dashboard",
+        "sales": "Sales",
+        "products": "Products",
+        "clients": "Clients",
+        "suppliers": "Suppliers",
+        "stock": "Inventory",
+        "hr": "Human Resources",
+        "finance": "Finance",
+        "reports": "Reports",
+        "settings": "Settings",
+        "help": "Help"
+    },
+    "auth": {
+        "loginTitle": "Sign In",
+        "email": "Email",
+        "password": "Password",
+        "rememberMe": "Remember me",
+        "forgotPassword": "Forgot password?",
+        "loginButton": "Sign In",
+        "invalidCredentials": "Invalid credentials",
+        "welcome": "Welcome to Kiasoft",
+        "loginSuccess": "Login successful",
+        "passwordLabel": "[JP] Senha",
+        "accessSystem": "[JP] Acessar Sistema",
+        "accessing": "[JP] Acedendo...",
+        "welcomeSimple": "[JP] Bem-vindo",
+        "enterCredentials": "[JP] Entre com suas credenciais para continuar.",
+        "professionalEmail": "[JP] Email Profissional"
+    },
+    "pos": {
+        "title": "Point of Sale",
+        "addProduct": "Add Product",
+        "total": "Total",
+        "pay": "Pay",
+        "discount": "Discount",
+        "customer": "Customer",
+        "paymentMethod": "Payment Method",
+        "cash": "Cash",
+        "card": "Card",
+        "quantity": "Quantity",
+        "price": "Price",
+        "cart": "Cart",
+        "empty": "Empty",
+        "checkout": "Checkout"
+    },
+    "hr": {
+        "employees": "Employees",
+        "addEmployee": "Add Employee",
+        "salary": "Salary",
+        "department": "Department",
+        "position": "Position",
+        "payroll": "Payroll",
+        "attendance": "Attendance",
+        "leave": "Leave",
+        "performance": "Performance"
+    },
+    "finance": {
+        "revenue": "Revenue",
+        "expense": "Expense",
+        "profit": "Profit",
+        "loss": "Loss",
+        "balance": "Balance",
+        "transaction": "Transaction",
+        "invoice": "Invoice",
+        "payment": "Payment",
+        "debt": "Debt"
+    },
+    "settings": {
+        "general": "General",
+        "company": "Company",
+        "users": "Users",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "currency": "Currency",
+        "timezone": "Timezone",
+        "theme": "Theme"
+    },
+    "dashboard": {
+        "title": "[JP] ANÁLISE DE DADOS",
+        "tabs": {
+            "overview": "[JP] Visão Geral",
+            "progress": "[JP] Progresso",
+            "tracking": "[JP] Tracking",
+            "reports": "[JP] Relatórios"
+        },
+        "cards": {
+            "salesAnalysis": {
+                "title": "[JP] Análise de Vendas",
+                "subtitle": "[JP] Performance mensal de receita",
+                "totalSales": "[JP] Vendas Totais",
+                "previousYear": "[JP] Ano Anterior"
+            },
+            "totalExpenses": {
+                "title": "[JP] Despesas Totais"
+            },
+            "goalProgress": {
+                "title": "[JP] Progresso da Meta",
+                "remaining": "[JP] Restante"
+            },
+            "distribution": {
+                "title": "[JP] Distribuição",
+                "subtitle": "[JP] Por Categoria",
+                "total": "[JP] Total"
+            },
+            "weeklyExpenses": {
+                "title": "[JP] Despesas Semanais",
+                "subtitle": "[JP] Fluxo de saída consolidado"
+            }
+        },
+        "charts": {
+            "sales": "[JP] Vendas",
+            "expenses": "[JP] Despesas",
+            "distribution": "[JP] Distribuição"
+        }
+    },
+    "sidebar": {
+        "groups": {
+            "main": "[JP] PRINCIPAL",
+            "purchases": "[JP] COMPRAS & DESPESAS",
+            "management": "[JP] GESTÃO",
+            "finance": "[JP] FINANCEIRO",
+            "hr": "[JP] RECURSOS HUMANOS",
+            "admin": "[JP] ADMINISTRAÇÃO"
+        },
+        "items": {
+            "dashboard": "[JP] Dashboard",
+            "sales": "[JP] Vendas & Serviços",
+            "serviceOrders": "[JP] Ordens Serviço",
+            "newExpense": "[JP] Nova Despesa",
+            "history": "[JP] Histórico",
+            "suppliers": "[JP] Fornecedores",
+            "clients": "[JP] Clientes",
+            "products": "[JP] Produtos e Serviços",
+            "archive": "[JP] Arquivo",
+            "overview": "[JP] Visão Geral",
+            "reports": "[JP] Relatórios",
+            "userArchive": "[JP] Arquivo do Usuário",
+            "loans": "[JP] Empréstimos",
+            "requests": "[JP] Solicitações",
+            "closeRegister": "[JP] Fechar Caixa",
+            "employees": "[JP] Funcionários",
+            "salaries": "[JP] Salários & Folhas",
+            "vacations": "[JP] Férias & Faltas",
+            "evaluations": "[JP] Avaliações",
+            "documents": "[JP] Documentos",
+            "settings": "[JP] Configurações",
+            "users": "[JP] Usuários",
+            "compliance": "[JP] Conformidade AGT",
+            "cashReport": "[JP] Relatório de Caixa",
+            "integrity": "[JP] Integridade"
+        }
+    },
+    "loginMarketing": {
+        "title": "[JP] Gestão Inteligente.",
+        "subtitle": "[JP] Potencialize a gestão da sua empresa com controle total e segurança.",
+        "os": "[JP] Sistema Operacional",
+        "version": "[JP] Versão",
+        "configNetwork": "[JP] Configurar Rede"
+    }
+}
